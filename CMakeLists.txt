@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(LocatorCalibration LANGUAGES CXX)
+add_executable(fixture_probe fixture_probe.cpp)
+target_compile_features(fixture_probe PRIVATE cxx_std_17)
+enable_testing()
+add_test(NAME fixture_a COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/cases/inspection_a/measurements.csv")
+add_test(NAME fixture_b COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/cases/inspection_b/measurements.csv")

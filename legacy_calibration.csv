@@ -1,0 +1,5 @@
+segment,footprint,min_volt,max_volt,um_per_volt,expanded_uncertainty_um
+S1,near,0,1,0.575,0.04
+S2,near,1,2,0.575,0.05
+S3,far,0,1,2,0.08
+S4,far,1,2,2,0.09

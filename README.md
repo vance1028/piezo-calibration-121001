@@ -5,3 +5,5 @@ forcing.csv 给出体力和电荷源在均匀横纵网格上的输入，boundary
 在 Linux 配置 CMake 3.16 或更新版本和一个 C++17 编译器。构建 fixture_probe 后，以一份 measurements.csv 作参数可以查看两个足迹在 2 V 档位的实际读数。CTest 包含两组样本读数检查。
 
 mesh_levels.csv 给出三档网格。candidate_parameters.csv 是维修台可用于本次复核的备件标称方案，重量及力学系数和现场载荷沿用资料同一单位。acceptance_uncertainty.csv 给定仪器在声明量纲里的绝对误差界限，不能将误差作为实际发生的偏差。readback_requests.csv 是不同装夹下的下一次读数查询，不能交换装夹标识。对于资料里相邻标定段的共有端点，两段都能覆盖时可使用两段均承认的读数；仅一段证据有效时应展示该段及其适用方向。
+
+holdover 目录是保留工作台基准时两份独立位移与电荷溯源记录，不是装夹结果表。旧近足迹、旧远足迹与移位后的目标足迹均以归一化 x 标记，实际位置按 8 毫米换算。next_use.csv 给出两个工位的本次读数承诺，measure_options.csv 给出当班可从原基准取到的补测和需要重装的次数、耗时与误差，只允许保留基准时做一次额外测量。sweep_limits.csv 记录实机允许探索的材料和装夹区间。

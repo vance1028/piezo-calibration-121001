@@ -1,0 +1,3 @@
+job,footprint,voltage,legacy_mean_um,allowed_deviation_um,deadline_second
+held_station,old_near,1,0.3529433041095,0.055,5
+moved_station,target,2,0.8574144144433,0.075,18

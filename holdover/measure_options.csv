@@ -1,0 +1,4 @@
+option,footprint,voltage,duration_second,can_keep_datum,uncertainty_um
+repeat_charge,old_far,2,4,1,0.035
+narrow_left,narrow_left,2,9,1,0.018
+reclamp_far,target,1,22,0,0.025

@@ -1,0 +1,6 @@
+variable,lower,upper
+polarization_scale,0.86,1.14
+relative_stiffness,0.85,1.2
+fixture_offset_mm,-0.15,0.15
+electrical_gain,0.97,1.03
+top_displacement_limit_um,5

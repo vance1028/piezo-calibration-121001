@@ -9,3 +9,20 @@ mesh_levels.csv 给出三档网格。candidate_parameters.csv 是维修台可用
 holdover 目录是保留工作台基准时两份独立位移与电荷溯源记录，不是装夹结果表。旧近足迹、旧远足迹与移位后的目标足迹均以归一化 x 标记，实际位置按 8 毫米换算。next_use.csv 给出两个工位的本次读数承诺，measure_options.csv 给出当班可从原基准取到的补测和需要重装的次数、耗时与误差，只允许保留基准时做一次额外测量。sweep_limits.csv 记录实机允许探索的材料和装夹区间。
 
 guard_stage 是有工作电极和绝缘浮置护环的分区试台。electrodes.csv 记录各外边区段和已测自由电荷允许范围。保持原装夹时，工作电极按各档励磁施加，浮置护环的电位须与同一条接线状态下的自由电荷相符，两电极间的间隔为绝缘。transfer_reference.csv 是独立的经验证电荷转移和对应光栅读数对照，电压下降时读数可能依赖先前阶段。charge_late_frames.csv 记录晚到的护环观测，工作电极和护环为不同接线。handoffs.csv 记录现有夹具的下次实际读数窗口。
+
+## 复核工具 calib_review
+
+除种子程序 `fixture_probe` 外，项目提供可重复使用的 C++17 复核工具 `calib_review`
+（源码在 `src/`，无第三方依赖，自带三网格耦合压电有限元与带状直接求解器）。完整
+用法、子命令、JSON/台账输出、实测数值验收结果（细网格场误差 ≤2%、积分偏差 ≤1%、
+收敛阶 ≥1.8）与各路径结论见 [TOOL.md](TOOL.md)。快速开始：
+
+```bash
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build -j
+ctest --test-dir build --output-on-failure
+build/calib_review review --root .            # 整份检修单 -> 可用区间/答复/台账
+build/calib_review verify --root .            # 三网格数值门槛（退出码即判定）
+build/calib_review query --root .             # 答复 readback_requests.csv
+build/calib_review query --root . \
+  --installation inspection_a --footprint near --volt 0.75 --mean-um 0.45
+```

@@ -6,7 +6,11 @@ node_modules/
 venv/
 dist/
 build/
+calib_output/
+asan_output/
 coverage/
 __pycache__/
 *.py[cod]
 .DS_Store
+*.core
+core.*

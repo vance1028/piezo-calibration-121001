@@ -1,0 +1,3778 @@
+{
+  "cases": [
+    {
+      "candidate_review": {
+        "candidate_mesh_nx": 32,
+        "candidate_mesh_ny": 16,
+        "candidates": [
+          {
+            "consistent_with_all_measurements": true,
+            "e_yy": 0.6,
+            "epsilon": 1.3,
+            "label": "catalog_forward",
+            "lambda": 2,
+            "max_abs_deviation_charge": 0.00442689335017,
+            "max_abs_deviation_mean_um": 5.52395437832e-05,
+            "max_abs_deviation_tilt": 0.000478319347329,
+            "mu": 1,
+            "observations_total": 15,
+            "observations_within_tolerance": 15,
+            "records": [
+              {
+                "absolute_deviation": 1.38098859462e-05,
+                "deviation": 1.38098859462e-05,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": 0.287426666667,
+                "predicted": 0.287440476553,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.000119579836832,
+                "deviation": 0.000119579836832,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.13,
+                "predicted": 0.130119579837,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 2.14438034907e-06,
+                "deviation": 2.14438034907e-06,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": 0.999546666667,
+                "predicted": 0.999548811047,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 1.70288641728e-05,
+                "deviation": -1.70288641728e-05,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.229,
+                "predicted": 0.228982971136,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.00110672333754,
+                "deviation": -0.00110672333754,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -0.538333333333,
+                "predicted": -0.539440056671,
+                "tolerance": 0.04,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 2.76197718921e-05,
+                "deviation": 2.76197718921e-05,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": 0.574853333333,
+                "predicted": 0.574880953105,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.000239159673665,
+                "deviation": 0.000239159673665,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.26,
+                "predicted": 0.260239159674,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 4.28876070346e-06,
+                "deviation": 4.28876070346e-06,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": 1.99909333333,
+                "predicted": 1.99909762209,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 3.40577283444e-05,
+                "deviation": -3.40577283444e-05,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.458,
+                "predicted": 0.457965942272,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.00221344667508,
+                "deviation": -0.00221344667508,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -1.07666666667,
+                "predicted": -1.07888011334,
+                "tolerance": 0.04,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 5.52395437832e-05,
+                "deviation": 5.52395437832e-05,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": 1.14970666667,
+                "predicted": 1.14976190621,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.000478319347329,
+                "deviation": 0.000478319347329,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.52,
+                "predicted": 0.520478319347,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 8.57752140027e-06,
+                "deviation": 8.57752140027e-06,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": 3.99818666667,
+                "predicted": 3.99819524419,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 6.81154566897e-05,
+                "deviation": -6.81154566897e-05,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.916,
+                "predicted": 0.915931884543,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.00442689335017,
+                "deviation": -0.00442689335017,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -2.15333333333,
+                "predicted": -2.15776022668,
+                "tolerance": 0.04,
+                "voltage": 2,
+                "within_tolerance": true
+              }
+            ]
+          },
+          {
+            "consistent_with_all_measurements": false,
+            "e_yy": -0.6,
+            "epsilon": 1.3,
+            "label": "catalog_reverse",
+            "lambda": 2,
+            "max_abs_deviation_charge": 1.21981542719,
+            "max_abs_deviation_mean_um": 3.09095997071,
+            "max_abs_deviation_tilt": 0.0160719625819,
+            "mu": 1,
+            "observations_total": 15,
+            "observations_within_tolerance": 6,
+            "records": [
+              {
+                "absolute_deviation": 0.771278765653,
+                "deviation": 0.771278765653,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": 0.287426666667,
+                "predicted": 1.05870543232,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.00383584321593,
+                "deviation": -0.00383584321593,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.13,
+                "predicted": 0.126164156784,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.772739992677,
+                "deviation": 0.772739992677,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": 0.999546666667,
+                "predicted": 1.77228665934,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.00401799064548,
+                "deviation": 0.00401799064548,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.229,
+                "predicted": 0.233017990645,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.304953856797,
+                "deviation": -0.304953856797,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -0.538333333333,
+                "predicted": -0.843287190131,
+                "tolerance": 0.04,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 1.54255753131,
+                "deviation": 1.54255753131,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": 0.574853333333,
+                "predicted": 2.11741086464,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.00767168643185,
+                "deviation": -0.00767168643185,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.26,
+                "predicted": 0.252328313568,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 1.54547998535,
+                "deviation": 1.54547998535,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": 1.99909333333,
+                "predicted": 3.54457331869,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.00803598129096,
+                "deviation": 0.00803598129096,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.458,
+                "predicted": 0.466035981291,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.609907713595,
+                "deviation": -0.609907713595,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -1.07666666667,
+                "predicted": -1.68657438026,
+                "tolerance": 0.04,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 3.08511506261,
+                "deviation": 3.08511506261,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": 1.14970666667,
+                "predicted": 4.23482172928,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0153433728637,
+                "deviation": -0.0153433728637,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.52,
+                "predicted": 0.504656627136,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 3.09095997071,
+                "deviation": 3.09095997071,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": 3.99818666667,
+                "predicted": 7.08914663738,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0160719625819,
+                "deviation": 0.0160719625819,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.916,
+                "predicted": 0.932071962582,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 1.21981542719,
+                "deviation": -1.21981542719,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -2.15333333333,
+                "predicted": -3.37314876052,
+                "tolerance": 0.04,
+                "voltage": 2,
+                "within_tolerance": false
+              }
+            ]
+          },
+          {
+            "consistent_with_all_measurements": false,
+            "e_yy": 0.6,
+            "epsilon": 1.3,
+            "label": "higher_stiffness_forward",
+            "lambda": 2,
+            "max_abs_deviation_charge": 0.0464318647049,
+            "max_abs_deviation_mean_um": 0.447663614485,
+            "max_abs_deviation_tilt": 0.112661091932,
+            "mu": 1.2,
+            "observations_total": 15,
+            "observations_within_tolerance": 4,
+            "records": [
+              {
+                "absolute_deviation": 0.0305930595196,
+                "deviation": -0.0305930595196,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": 0.287426666667,
+                "predicted": 0.256833607147,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.0127534787761,
+                "deviation": -0.0127534787761,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.13,
+                "predicted": 0.117246521224,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.111915903621,
+                "deviation": -0.111915903621,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": 0.999546666667,
+                "predicted": 0.887630763045,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.028165272983,
+                "deviation": -0.028165272983,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.229,
+                "predicted": 0.200834727017,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0116079661762,
+                "deviation": -0.0116079661762,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -0.538333333333,
+                "predicted": -0.54994129951,
+                "tolerance": 0.04,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.0611861190391,
+                "deviation": -0.0611861190391,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": 0.574853333333,
+                "predicted": 0.513667214294,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0255069575522,
+                "deviation": -0.0255069575522,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.26,
+                "predicted": 0.234493042448,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.223831807243,
+                "deviation": -0.223831807243,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": 1.99909333333,
+                "predicted": 1.77526152609,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0563305459659,
+                "deviation": -0.0563305459659,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.458,
+                "predicted": 0.401669454034,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0232159323524,
+                "deviation": -0.0232159323524,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -1.07666666667,
+                "predicted": -1.09988259902,
+                "tolerance": 0.04,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.122372238078,
+                "deviation": -0.122372238078,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": 1.14970666667,
+                "predicted": 1.02733442859,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0510139151044,
+                "deviation": -0.0510139151044,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.52,
+                "predicted": 0.468986084896,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.447663614485,
+                "deviation": -0.447663614485,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": 3.99818666667,
+                "predicted": 3.55052305218,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.112661091932,
+                "deviation": -0.112661091932,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.916,
+                "predicted": 0.803338908068,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0464318647049,
+                "deviation": -0.0464318647049,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -2.15333333333,
+                "predicted": -2.19976519804,
+                "tolerance": 0.04,
+                "voltage": 2,
+                "within_tolerance": false
+              }
+            ]
+          },
+          {
+            "consistent_with_all_measurements": false,
+            "e_yy": -0.6,
+            "epsilon": 1.3,
+            "label": "higher_stiffness_reverse",
+            "lambda": 2,
+            "max_abs_deviation_charge": 1.1150330598,
+            "max_abs_deviation_mean_um": 2.54497469298,
+            "max_abs_deviation_tilt": 0.0995936136562,
+            "mu": 1.2,
+            "observations_total": 15,
+            "observations_within_tolerance": 2,
+            "records": [
+              {
+                "absolute_deviation": 0.636243673245,
+                "deviation": 0.636243673245,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": 0.287426666667,
+                "predicted": 0.923670339912,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.015950918525,
+                "deviation": -0.015950918525,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.13,
+                "predicted": 0.114049081475,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.556113063126,
+                "deviation": 0.556113063126,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": 0.999546666667,
+                "predicted": 1.55565972979,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.024898403414,
+                "deviation": -0.024898403414,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.229,
+                "predicted": 0.204101596586,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.278758264949,
+                "deviation": -0.278758264949,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -0.538333333333,
+                "predicted": -0.817091598282,
+                "tolerance": 0.04,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 1.27248734649,
+                "deviation": 1.27248734649,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": 0.574853333333,
+                "predicted": 1.84734067982,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0319018370499,
+                "deviation": -0.0319018370499,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.26,
+                "predicted": 0.22809816295,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 1.11222612625,
+                "deviation": 1.11222612625,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": 1.99909333333,
+                "predicted": 3.11131945959,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0497968068281,
+                "deviation": -0.0497968068281,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.458,
+                "predicted": 0.408203193172,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.557516529898,
+                "deviation": -0.557516529898,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -1.07666666667,
+                "predicted": -1.63418319656,
+                "tolerance": 0.04,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 2.54497469298,
+                "deviation": 2.54497469298,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": 1.14970666667,
+                "predicted": 3.69468135965,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0638036740999,
+                "deviation": -0.0638036740999,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.52,
+                "predicted": 0.4561963259,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 2.2244522525,
+                "deviation": 2.2244522525,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": 3.99818666667,
+                "predicted": 6.22263891917,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0995936136562,
+                "deviation": -0.0995936136562,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": 0.916,
+                "predicted": 0.816406386344,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 1.1150330598,
+                "deviation": -1.1150330598,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -2.15333333333,
+                "predicted": -3.26836639313,
+                "tolerance": 0.04,
+                "voltage": 2,
+                "within_tolerance": false
+              }
+            ]
+          }
+        ],
+        "evidence_consistent_candidates": [
+          "catalog_forward"
+        ],
+        "indistinguishable_candidates": [
+          "catalog_forward"
+        ]
+      },
+      "clamping_signature": "f8aa820f4b5ac6a1",
+      "confirmed_candidate": "catalog_forward",
+      "geometry": [
+        {
+          "end_x": 0.36,
+          "footprint": "near",
+          "root_x": 0.19,
+          "span_mm": 1.36
+        },
+        {
+          "end_x": 0.88,
+          "footprint": "far",
+          "root_x": 0.66,
+          "span_mm": 1.76
+        }
+      ],
+      "indistinguishable_explanations": [
+        "catalog_forward"
+      ],
+      "installation": "inspection_a",
+      "issued_rulers": [
+        {
+          "basis": [
+            "候选 catalog_forward 与三个励磁档位的均值/倾斜及去重后线电荷全部在仪器误差界内",
+            "三网格 FEM 对独立 reference_field 的细网格相对误差与收敛阶满足验收阈值",
+            "区间仅对装夹签名 f8aa820f4b5ac6a1 有效，不得套用于其他装夹"
+          ],
+          "clamping_signature": "f8aa820f4b5ac6a1",
+          "confirmed_candidate": "catalog_forward",
+          "footprint": "near",
+          "installation": "inspection_a",
+          "instrument_mean_tolerance_um": 0.035,
+          "issued_band_um": 0.0350129684991,
+          "max_record_residual_um": 1.29684991426e-05,
+          "ruler_kind": "physics_model_issued",
+          "slope_um_per_volt": 0.574859817583,
+          "tilt_slope_um_per_mm_per_volt": 0.259981576219,
+          "vmax": 2,
+          "vmin": 0
+        },
+        {
+          "basis": [
+            "候选 catalog_forward 与三个励磁档位的均值/倾斜及去重后线电荷全部在仪器误差界内",
+            "三网格 FEM 对独立 reference_field 的细网格相对误差与收敛阶满足验收阈值",
+            "区间仅对装夹签名 f8aa820f4b5ac6a1 有效，不得套用于其他装夹"
+          ],
+          "clamping_signature": "f8aa820f4b5ac6a1",
+          "confirmed_candidate": "catalog_forward",
+          "footprint": "far",
+          "installation": "inspection_a",
+          "instrument_mean_tolerance_um": 0.035,
+          "issued_band_um": 0.0350030020204,
+          "max_record_residual_um": 3.00202040515e-06,
+          "ruler_kind": "physics_model_issued",
+          "slope_um_per_volt": 1.99909483434,
+          "tilt_slope_um_per_mm_per_volt": 0.457993466162,
+          "vmax": 2,
+          "vmin": 0
+        }
+      ],
+      "material": {
+        "e_yy": 0.6,
+        "epsilon": 1.3,
+        "lambda": 2,
+        "mu": 1
+      },
+      "mesh_verification": {
+        "clamping_signature": "f8aa820f4b5ac6a1",
+        "convergence_summary": {
+          "fields": [
+            {
+              "field": "ux",
+              "order_fine_pair_rmse": 1.85827694657,
+              "order_fit_mse": 3.73581704717,
+              "order_fit_rmse": 1.86790852358,
+              "pass": true,
+              "required_order": 1.8
+            },
+            {
+              "field": "uy",
+              "order_fine_pair_rmse": 1.96215715997,
+              "order_fit_mse": 3.70839152439,
+              "order_fit_rmse": 1.85419576219,
+              "pass": true,
+              "required_order": 1.8
+            },
+            {
+              "field": "potential",
+              "order_fine_pair_rmse": 2.00124787956,
+              "order_fit_mse": 4.51949711897,
+              "order_fit_rmse": 2.25974855948,
+              "pass": true,
+              "required_order": 1.8
+            }
+          ],
+          "min_order_fit_rmse": 1.85419576219,
+          "pass": true,
+          "required_order": 1.8
+        },
+        "gate_detail": {
+          "convergence_order_pass": true,
+          "fine_field_errors_pass": true,
+          "fine_integrals_pass_1pct": true,
+          "potential": {
+            "field": "potential",
+            "limit": 0.02,
+            "pass": true,
+            "relative_error": 2.50234725143e-06
+          },
+          "ux": {
+            "field": "ux",
+            "limit": 0.02,
+            "pass": true,
+            "relative_error": 2.1833226382e-06
+          },
+          "uy": {
+            "field": "uy",
+            "limit": 0.02,
+            "pass": true,
+            "relative_error": 4.95861118605e-05
+          }
+        },
+        "gates_pass": true,
+        "installation": "inspection_a",
+        "levels": [
+          {
+            "charge_obs_nc_per_mm": -1.07666666667,
+            "charge_pred_nc_per_mm": -1.0811040369,
+            "charge_relative_error": 0.00412139650028,
+            "charge_within_1pct": true,
+            "fields": [
+              {
+                "field": "ux",
+                "max_abs_err": 0.000710458909424,
+                "mse_norm2": 1.20710738856e-08,
+                "relative_l2": 0,
+                "relative_l2_scaled_by_displacement": 2.90878021374e-05,
+                "rmse_norm": 0.000109868438988,
+                "zero_reference": true
+              },
+              {
+                "field": "uy",
+                "max_abs_err": 0.000654731650242,
+                "mse_norm2": 2.07405625318e-08,
+                "relative_l2": 0.00064818225936,
+                "rmse_norm": 0.000144015841253,
+                "zero_reference": false
+              },
+              {
+                "field": "potential",
+                "max_abs_err": 8.71795624661e-05,
+                "mse_norm2": 1.13874336544e-09,
+                "relative_l2": 5.73920549084e-05,
+                "rmse_norm": 3.37452717494e-05,
+                "zero_reference": false
+              }
+            ],
+            "footprint_checks": [
+              {
+                "footprint": "near",
+                "mean_obs_um": 0.574853333333,
+                "mean_pred_um": 0.574985145272,
+                "mean_relative_error": 0.000229296642259,
+                "mean_within_1pct": true,
+                "tilt_abs_error": 0.000823686785652,
+                "tilt_obs": 0.26,
+                "tilt_pred": 0.260823686786,
+                "x_high": 0.36,
+                "x_low": 0.19
+              },
+              {
+                "footprint": "far",
+                "mean_obs_um": 1.99909333333,
+                "mean_pred_um": 1.99906152267,
+                "mean_relative_error": 1.59125429024e-05,
+                "mean_within_1pct": true,
+                "tilt_abs_error": 0.000873294679261,
+                "tilt_obs": 0.458,
+                "tilt_pred": 0.457126705321,
+                "x_high": 0.88,
+                "x_low": 0.66
+              }
+            ],
+            "integrals_pass_1pct": true,
+            "level": 1,
+            "nx": 16,
+            "ny": 8,
+            "solver": "self_contained_banded_doolittle_lu",
+            "solver_converged": true,
+            "solver_iterations": 0,
+            "solver_residual": 1.46152117507e-14
+          },
+          {
+            "charge_obs_nc_per_mm": -1.07666666667,
+            "charge_pred_nc_per_mm": -1.07888011334,
+            "charge_relative_error": 0.00205583282515,
+            "charge_within_1pct": true,
+            "convergence_from_previous": {
+              "min_order_rmse": 1.74623436442,
+              "pair_pass": false,
+              "potential_order_mse": 5.03649847882,
+              "potential_order_rmse": 2.51824923941,
+              "required_order": 1.8,
+              "ux_order_mse": 3.75508020119,
+              "ux_order_rmse": 1.87754010059,
+              "uy_order_mse": 3.49246872884,
+              "uy_order_rmse": 1.74623436442
+            },
+            "fields": [
+              {
+                "field": "ux",
+                "max_abs_err": 0.000228356757811,
+                "mse_norm2": 8.94034198115e-10,
+                "relative_l2": 0,
+                "relative_l2_scaled_by_displacement": 7.91616830314e-06,
+                "rmse_norm": 2.9900404648e-05,
+                "zero_reference": true
+              },
+              {
+                "field": "uy",
+                "max_abs_err": 0.000195893384266,
+                "mse_norm2": 1.84281901559e-09,
+                "relative_l2": 0.000193209384566,
+                "rmse_norm": 4.29280679229e-05,
+                "zero_reference": false
+              },
+              {
+                "field": "potential",
+                "max_abs_err": 1.37647442354e-05,
+                "mse_norm2": 3.46967458111e-11,
+                "relative_l2": 1.00180505143e-05,
+                "rmse_norm": 5.89039436804e-06,
+                "zero_reference": false
+              }
+            ],
+            "footprint_checks": [
+              {
+                "footprint": "near",
+                "mean_obs_um": 0.574853333333,
+                "mean_pred_um": 0.574880953105,
+                "mean_relative_error": 4.80466412745e-05,
+                "mean_within_1pct": true,
+                "tilt_abs_error": 0.000239159673665,
+                "tilt_obs": 0.26,
+                "tilt_pred": 0.260239159674,
+                "x_high": 0.36,
+                "x_low": 0.19
+              },
+              {
+                "footprint": "far",
+                "mean_obs_um": 1.99909333333,
+                "mean_pred_um": 1.99909762209,
+                "mean_relative_error": 2.14535291172e-06,
+                "mean_within_1pct": true,
+                "tilt_abs_error": 3.40577283444e-05,
+                "tilt_obs": 0.458,
+                "tilt_pred": 0.457965942272,
+                "x_high": 0.88,
+                "x_low": 0.66
+              }
+            ],
+            "integrals_pass_1pct": true,
+            "level": 2,
+            "nx": 32,
+            "ny": 16,
+            "solver": "self_contained_banded_doolittle_lu",
+            "solver_converged": true,
+            "solver_iterations": 0,
+            "solver_residual": 3.90837655208e-14
+          },
+          {
+            "charge_obs_nc_per_mm": -1.07666666667,
+            "charge_pred_nc_per_mm": -1.07777210579,
+            "charge_relative_error": 0.00102672364632,
+            "charge_within_1pct": true,
+            "convergence_from_previous": {
+              "min_order_rmse": 1.85827694657,
+              "pair_pass": true,
+              "potential_order_mse": 4.00249575912,
+              "potential_order_rmse": 2.00124787956,
+              "required_order": 1.8,
+              "ux_order_mse": 3.71655389315,
+              "ux_order_rmse": 1.85827694657,
+              "uy_order_mse": 3.92431431993,
+              "uy_order_rmse": 1.96215715997
+            },
+            "fields": [
+              {
+                "field": "ux",
+                "max_abs_err": 6.98130692609e-05,
+                "mse_norm2": 6.80079884125e-11,
+                "relative_l2": 0,
+                "relative_l2_scaled_by_displacement": 2.1833226382e-06,
+                "rmse_norm": 8.24669560567e-06,
+                "zero_reference": true
+              },
+              {
+                "field": "uy",
+                "max_abs_err": 5.70662039077e-05,
+                "mse_norm2": 1.21379784547e-10,
+                "relative_l2": 4.95861118605e-05,
+                "rmse_norm": 1.10172494093e-05,
+                "zero_reference": false
+              },
+              {
+                "field": "potential",
+                "max_abs_err": 3.43893687949e-06,
+                "mse_norm2": 2.16479842581e-12,
+                "relative_l2": 2.50234725143e-06,
+                "rmse_norm": 1.47132539766e-06,
+                "zero_reference": false
+              }
+            ],
+            "footprint_checks": [
+              {
+                "footprint": "near",
+                "mean_obs_um": 0.574853333333,
+                "mean_pred_um": 0.574859817583,
+                "mean_relative_error": 1.12798329544e-05,
+                "mean_within_1pct": true,
+                "tilt_abs_error": 1.8423780944e-05,
+                "tilt_obs": 0.26,
+                "tilt_pred": 0.259981576219,
+                "x_high": 0.36,
+                "x_low": 0.19
+              },
+              {
+                "footprint": "far",
+                "mean_obs_um": 1.99909333333,
+                "mean_pred_um": 1.99909483434,
+                "mean_relative_error": 7.50845487018e-07,
+                "mean_within_1pct": true,
+                "tilt_abs_error": 6.53383775051e-06,
+                "tilt_obs": 0.458,
+                "tilt_pred": 0.457993466162,
+                "x_high": 0.88,
+                "x_low": 0.66
+              }
+            ],
+            "integrals_pass_1pct": true,
+            "level": 3,
+            "nx": 64,
+            "ny": 32,
+            "solver": "self_contained_banded_doolittle_lu",
+            "solver_converged": true,
+            "solver_iterations": 0,
+            "solver_residual": 1.13846129744e-13
+          }
+        ]
+      },
+      "segments": [
+        {
+          "allowed_clamp_offset_mm": 0.15,
+          "confirmed_candidate": "catalog_forward",
+          "confirmed_model_slope_um_per_volt": 0.574859817583,
+          "confirmed_model_tilt_slope": 0.259981576219,
+          "continuous_samples": [
+            {
+              "band_high_um": 0.04,
+              "band_low_um": -0.04,
+              "inside_band": true,
+              "legacy_ruler_um": 0,
+              "model_um": 0,
+              "voltage": 0
+            },
+            {
+              "band_high_um": 0.111875,
+              "band_low_um": 0.031875,
+              "inside_band": true,
+              "legacy_ruler_um": 0.071875,
+              "model_um": 0.0718574771979,
+              "voltage": 0.125
+            },
+            {
+              "band_high_um": 0.18375,
+              "band_low_um": 0.10375,
+              "inside_band": true,
+              "legacy_ruler_um": 0.14375,
+              "model_um": 0.143714954396,
+              "voltage": 0.25
+            },
+            {
+              "band_high_um": 0.255625,
+              "band_low_um": 0.175625,
+              "inside_band": true,
+              "legacy_ruler_um": 0.215625,
+              "model_um": 0.215572431594,
+              "voltage": 0.375
+            },
+            {
+              "band_high_um": 0.3275,
+              "band_low_um": 0.2475,
+              "inside_band": true,
+              "legacy_ruler_um": 0.2875,
+              "model_um": 0.287429908791,
+              "voltage": 0.5
+            },
+            {
+              "band_high_um": 0.399375,
+              "band_low_um": 0.319375,
+              "inside_band": true,
+              "legacy_ruler_um": 0.359375,
+              "model_um": 0.359287385989,
+              "voltage": 0.625
+            },
+            {
+              "band_high_um": 0.47125,
+              "band_low_um": 0.39125,
+              "inside_band": true,
+              "legacy_ruler_um": 0.43125,
+              "model_um": 0.431144863187,
+              "voltage": 0.75
+            },
+            {
+              "band_high_um": 0.543125,
+              "band_low_um": 0.463125,
+              "inside_band": true,
+              "legacy_ruler_um": 0.503125,
+              "model_um": 0.503002340385,
+              "voltage": 0.875
+            },
+            {
+              "band_high_um": 0.615,
+              "band_low_um": 0.535,
+              "inside_band": true,
+              "legacy_ruler_um": 0.575,
+              "model_um": 0.574859817583,
+              "voltage": 1
+            }
+          ],
+          "continuous_segment_within_legacy_band": true,
+          "covers_top_surface": true,
+          "footprint": "near",
+          "footprint_span_mm": 1.36,
+          "footprint_x0": 0.19,
+          "footprint_x1": 0.36,
+          "legacy_expanded_uncertainty_um": 0.04,
+          "legacy_slope_um_per_volt": 0.575,
+          "max_band_violation_um": 0,
+          "max_model_minus_ruler_um": 0.000140182417094,
+          "reclamp_offset_sensitivity_um_at_segment_maxV": 0.03956325597,
+          "record_stage_checks": [
+            {
+              "legacy_ruler_um": 0.2875,
+              "observed_mean_um": 0.287426666667,
+              "residual_um": -7.3333333333e-05,
+              "voltage": 0.5,
+              "within_expanded_band": true
+            },
+            {
+              "legacy_ruler_um": 0.575,
+              "observed_mean_um": 0.574853333333,
+              "residual_um": -0.000146666666667,
+              "voltage": 1,
+              "within_expanded_band": true
+            }
+          ],
+          "records_fit_legacy_band": true,
+          "segment": "S1",
+          "usable": true,
+          "verdict": "legacy_reused",
+          "verdict_reason": "证据一致候选的连续曲线在整段电压与实际足迹区间内均落在原标定扩展不确定带内",
+          "volt_max": 1,
+          "volt_min": 0,
+          "within_allowed_clamp_offset_envelope": true
+        },
+        {
+          "allowed_clamp_offset_mm": 0.15,
+          "confirmed_candidate": "catalog_forward",
+          "confirmed_model_slope_um_per_volt": 0.574859817583,
+          "confirmed_model_tilt_slope": 0.259981576219,
+          "continuous_samples": [
+            {
+              "band_high_um": 0.625,
+              "band_low_um": 0.525,
+              "inside_band": true,
+              "legacy_ruler_um": 0.575,
+              "model_um": 0.574859817583,
+              "voltage": 1
+            },
+            {
+              "band_high_um": 0.696875,
+              "band_low_um": 0.596875,
+              "inside_band": true,
+              "legacy_ruler_um": 0.646875,
+              "model_um": 0.646717294781,
+              "voltage": 1.125
+            },
+            {
+              "band_high_um": 0.76875,
+              "band_low_um": 0.66875,
+              "inside_band": true,
+              "legacy_ruler_um": 0.71875,
+              "model_um": 0.718574771979,
+              "voltage": 1.25
+            },
+            {
+              "band_high_um": 0.840625,
+              "band_low_um": 0.740625,
+              "inside_band": true,
+              "legacy_ruler_um": 0.790625,
+              "model_um": 0.790432249176,
+              "voltage": 1.375
+            },
+            {
+              "band_high_um": 0.9125,
+              "band_low_um": 0.8125,
+              "inside_band": true,
+              "legacy_ruler_um": 0.8625,
+              "model_um": 0.862289726374,
+              "voltage": 1.5
+            },
+            {
+              "band_high_um": 0.984375,
+              "band_low_um": 0.884375,
+              "inside_band": true,
+              "legacy_ruler_um": 0.934375,
+              "model_um": 0.934147203572,
+              "voltage": 1.625
+            },
+            {
+              "band_high_um": 1.05625,
+              "band_low_um": 0.95625,
+              "inside_band": true,
+              "legacy_ruler_um": 1.00625,
+              "model_um": 1.00600468077,
+              "voltage": 1.75
+            },
+            {
+              "band_high_um": 1.128125,
+              "band_low_um": 1.028125,
+              "inside_band": true,
+              "legacy_ruler_um": 1.078125,
+              "model_um": 1.07786215797,
+              "voltage": 1.875
+            },
+            {
+              "band_high_um": 1.2,
+              "band_low_um": 1.1,
+              "inside_band": true,
+              "legacy_ruler_um": 1.15,
+              "model_um": 1.14971963517,
+              "voltage": 2
+            }
+          ],
+          "continuous_segment_within_legacy_band": true,
+          "covers_top_surface": true,
+          "footprint": "near",
+          "footprint_span_mm": 1.36,
+          "footprint_x0": 0.19,
+          "footprint_x1": 0.36,
+          "legacy_expanded_uncertainty_um": 0.05,
+          "legacy_slope_um_per_volt": 0.575,
+          "max_band_violation_um": 0,
+          "max_model_minus_ruler_um": 0.000280364834187,
+          "reclamp_offset_sensitivity_um_at_segment_maxV": 0.0791265119399,
+          "record_stage_checks": [
+            {
+              "legacy_ruler_um": 0.575,
+              "observed_mean_um": 0.574853333333,
+              "residual_um": -0.000146666666667,
+              "voltage": 1,
+              "within_expanded_band": true
+            },
+            {
+              "legacy_ruler_um": 1.15,
+              "observed_mean_um": 1.14970666667,
+              "residual_um": -0.00029333333333,
+              "voltage": 2,
+              "within_expanded_band": true
+            }
+          ],
+          "records_fit_legacy_band": true,
+          "segment": "S2",
+          "usable": true,
+          "verdict": "legacy_reused",
+          "verdict_reason": "证据一致候选的连续曲线在整段电压与实际足迹区间内均落在原标定扩展不确定带内",
+          "volt_max": 2,
+          "volt_min": 1,
+          "within_allowed_clamp_offset_envelope": true
+        },
+        {
+          "allowed_clamp_offset_mm": 0.15,
+          "confirmed_candidate": "catalog_forward",
+          "confirmed_model_slope_um_per_volt": 1.99909483434,
+          "confirmed_model_tilt_slope": 0.457993466162,
+          "continuous_samples": [
+            {
+              "band_high_um": 0.08,
+              "band_low_um": -0.08,
+              "inside_band": true,
+              "legacy_ruler_um": 0,
+              "model_um": 0,
+              "voltage": 0
+            },
+            {
+              "band_high_um": 0.33,
+              "band_low_um": 0.17,
+              "inside_band": true,
+              "legacy_ruler_um": 0.25,
+              "model_um": 0.249886854293,
+              "voltage": 0.125
+            },
+            {
+              "band_high_um": 0.58,
+              "band_low_um": 0.42,
+              "inside_band": true,
+              "legacy_ruler_um": 0.5,
+              "model_um": 0.499773708586,
+              "voltage": 0.25
+            },
+            {
+              "band_high_um": 0.83,
+              "band_low_um": 0.67,
+              "inside_band": true,
+              "legacy_ruler_um": 0.75,
+              "model_um": 0.749660562879,
+              "voltage": 0.375
+            },
+            {
+              "band_high_um": 1.08,
+              "band_low_um": 0.92,
+              "inside_band": true,
+              "legacy_ruler_um": 1,
+              "model_um": 0.999547417172,
+              "voltage": 0.5
+            },
+            {
+              "band_high_um": 1.33,
+              "band_low_um": 1.17,
+              "inside_band": true,
+              "legacy_ruler_um": 1.25,
+              "model_um": 1.24943427146,
+              "voltage": 0.625
+            },
+            {
+              "band_high_um": 1.58,
+              "band_low_um": 1.42,
+              "inside_band": true,
+              "legacy_ruler_um": 1.5,
+              "model_um": 1.49932112576,
+              "voltage": 0.75
+            },
+            {
+              "band_high_um": 1.83,
+              "band_low_um": 1.67,
+              "inside_band": true,
+              "legacy_ruler_um": 1.75,
+              "model_um": 1.74920798005,
+              "voltage": 0.875
+            },
+            {
+              "band_high_um": 2.08,
+              "band_low_um": 1.92,
+              "inside_band": true,
+              "legacy_ruler_um": 2,
+              "model_um": 1.99909483434,
+              "voltage": 1
+            }
+          ],
+          "continuous_segment_within_legacy_band": true,
+          "covers_top_surface": true,
+          "footprint": "far",
+          "footprint_span_mm": 1.76,
+          "footprint_x0": 0.66,
+          "footprint_x1": 0.88,
+          "legacy_expanded_uncertainty_um": 0.08,
+          "legacy_slope_um_per_volt": 2,
+          "max_band_violation_um": 0,
+          "max_model_minus_ruler_um": 0.000905165656462,
+          "reclamp_offset_sensitivity_um_at_segment_maxV": 0.0692602529022,
+          "record_stage_checks": [
+            {
+              "legacy_ruler_um": 1,
+              "observed_mean_um": 0.999546666667,
+              "residual_um": -0.000453333333333,
+              "voltage": 0.5,
+              "within_expanded_band": true
+            },
+            {
+              "legacy_ruler_um": 2,
+              "observed_mean_um": 1.99909333333,
+              "residual_um": -0.00090666666667,
+              "voltage": 1,
+              "within_expanded_band": true
+            }
+          ],
+          "records_fit_legacy_band": true,
+          "segment": "S3",
+          "usable": true,
+          "verdict": "legacy_reused",
+          "verdict_reason": "证据一致候选的连续曲线在整段电压与实际足迹区间内均落在原标定扩展不确定带内",
+          "volt_max": 1,
+          "volt_min": 0,
+          "within_allowed_clamp_offset_envelope": true
+        },
+        {
+          "allowed_clamp_offset_mm": 0.15,
+          "confirmed_candidate": "catalog_forward",
+          "confirmed_model_slope_um_per_volt": 1.99909483434,
+          "confirmed_model_tilt_slope": 0.457993466162,
+          "continuous_samples": [
+            {
+              "band_high_um": 2.09,
+              "band_low_um": 1.91,
+              "inside_band": true,
+              "legacy_ruler_um": 2,
+              "model_um": 1.99909483434,
+              "voltage": 1
+            },
+            {
+              "band_high_um": 2.34,
+              "band_low_um": 2.16,
+              "inside_band": true,
+              "legacy_ruler_um": 2.25,
+              "model_um": 2.24898168864,
+              "voltage": 1.125
+            },
+            {
+              "band_high_um": 2.59,
+              "band_low_um": 2.41,
+              "inside_band": true,
+              "legacy_ruler_um": 2.5,
+              "model_um": 2.49886854293,
+              "voltage": 1.25
+            },
+            {
+              "band_high_um": 2.84,
+              "band_low_um": 2.66,
+              "inside_band": true,
+              "legacy_ruler_um": 2.75,
+              "model_um": 2.74875539722,
+              "voltage": 1.375
+            },
+            {
+              "band_high_um": 3.09,
+              "band_low_um": 2.91,
+              "inside_band": true,
+              "legacy_ruler_um": 3,
+              "model_um": 2.99864225152,
+              "voltage": 1.5
+            },
+            {
+              "band_high_um": 3.34,
+              "band_low_um": 3.16,
+              "inside_band": true,
+              "legacy_ruler_um": 3.25,
+              "model_um": 3.24852910581,
+              "voltage": 1.625
+            },
+            {
+              "band_high_um": 3.59,
+              "band_low_um": 3.41,
+              "inside_band": true,
+              "legacy_ruler_um": 3.5,
+              "model_um": 3.4984159601,
+              "voltage": 1.75
+            },
+            {
+              "band_high_um": 3.84,
+              "band_low_um": 3.66,
+              "inside_band": true,
+              "legacy_ruler_um": 3.75,
+              "model_um": 3.74830281439,
+              "voltage": 1.875
+            },
+            {
+              "band_high_um": 4.09,
+              "band_low_um": 3.91,
+              "inside_band": true,
+              "legacy_ruler_um": 4,
+              "model_um": 3.99818966869,
+              "voltage": 2
+            }
+          ],
+          "continuous_segment_within_legacy_band": true,
+          "covers_top_surface": true,
+          "footprint": "far",
+          "footprint_span_mm": 1.76,
+          "footprint_x0": 0.66,
+          "footprint_x1": 0.88,
+          "legacy_expanded_uncertainty_um": 0.09,
+          "legacy_slope_um_per_volt": 2,
+          "max_band_violation_um": 0,
+          "max_model_minus_ruler_um": 0.00181033131292,
+          "reclamp_offset_sensitivity_um_at_segment_maxV": 0.138520505804,
+          "record_stage_checks": [
+            {
+              "legacy_ruler_um": 2,
+              "observed_mean_um": 1.99909333333,
+              "residual_um": -0.00090666666667,
+              "voltage": 1,
+              "within_expanded_band": true
+            },
+            {
+              "legacy_ruler_um": 4,
+              "observed_mean_um": 3.99818666667,
+              "residual_um": -0.00181333333333,
+              "voltage": 2,
+              "within_expanded_band": true
+            }
+          ],
+          "records_fit_legacy_band": true,
+          "segment": "S4",
+          "usable": true,
+          "verdict": "legacy_reused",
+          "verdict_reason": "证据一致候选的连续曲线在整段电压与实际足迹区间内均落在原标定扩展不确定带内",
+          "volt_max": 2,
+          "volt_min": 1,
+          "within_allowed_clamp_offset_envelope": true
+        }
+      ]
+    },
+    {
+      "candidate_review": {
+        "candidate_mesh_nx": 32,
+        "candidate_mesh_ny": 16,
+        "candidates": [
+          {
+            "consistent_with_all_measurements": false,
+            "e_yy": 0.6,
+            "epsilon": 1.3,
+            "label": "catalog_forward",
+            "lambda": 2,
+            "max_abs_deviation_charge": 0.966002568097,
+            "max_abs_deviation_mean_um": 3.39306153183,
+            "max_abs_deviation_tilt": 0.114131658108,
+            "mu": 1,
+            "observations_total": 15,
+            "observations_within_tolerance": 1,
+            "records": [
+              {
+                "absolute_deviation": 0.796492451937,
+                "deviation": -0.796492451937,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": -0.240917333333,
+                "predicted": -1.03740978527,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0134646983323,
+                "deviation": -0.0134646983323,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.1248,
+                "predicted": -0.138264698332,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.848265382958,
+                "deviation": -0.848265382958,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": -0.604789333333,
+                "predicted": -1.45305471629,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0285329145269,
+                "deviation": -0.0285329145269,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.1736,
+                "predicted": -0.202132914527,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.241500642024,
+                "deviation": -0.241500642024,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -0.591333333333,
+                "predicted": -0.832833975358,
+                "tolerance": 0.04,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 1.59298490387,
+                "deviation": -1.59298490387,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": -0.481834666667,
+                "predicted": -2.07481957054,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0269293966646,
+                "deviation": -0.0269293966646,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.2496,
+                "predicted": -0.276529396665,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 1.69653076592,
+                "deviation": -1.69653076592,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": -1.20957866667,
+                "predicted": -2.90610943258,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0570658290539,
+                "deviation": -0.0570658290539,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.3472,
+                "predicted": -0.404265829054,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.483001284048,
+                "deviation": -0.483001284048,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -1.18266666667,
+                "predicted": -1.66566795072,
+                "tolerance": 0.04,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 3.18596980775,
+                "deviation": -3.18596980775,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": -0.963669333333,
+                "predicted": -4.14963914108,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0538587933292,
+                "deviation": -0.0538587933292,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.4992,
+                "predicted": -0.553058793329,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 3.39306153183,
+                "deviation": -3.39306153183,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": -2.41915733333,
+                "predicted": -5.81221886516,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.114131658108,
+                "deviation": -0.114131658108,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.6944,
+                "predicted": -0.808531658108,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.966002568097,
+                "deviation": -0.966002568097,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -2.36533333333,
+                "predicted": -3.33133590143,
+                "tolerance": 0.04,
+                "voltage": 2,
+                "within_tolerance": false
+              }
+            ]
+          },
+          {
+            "consistent_with_all_measurements": false,
+            "e_yy": -0.6,
+            "epsilon": 1.3,
+            "label": "catalog_reverse",
+            "lambda": 2,
+            "max_abs_deviation_charge": 0.0304276361478,
+            "max_abs_deviation_mean_um": 0.3090475078,
+            "max_abs_deviation_tilt": 0.0969223534495,
+            "mu": 1,
+            "observations_total": 15,
+            "observations_within_tolerance": 6,
+            "records": [
+              {
+                "absolute_deviation": 0.0286023669784,
+                "deviation": -0.0286023669784,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": -0.240917333333,
+                "predicted": -0.269519700312,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.0157627135886,
+                "deviation": -0.0157627135886,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.1248,
+                "predicted": -0.140562713589,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.07726187695,
+                "deviation": -0.07726187695,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": -0.604789333333,
+                "predicted": -0.682051210283,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0242305883624,
+                "deviation": -0.0242305883624,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.1736,
+                "predicted": -0.197830588362,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.00760690903695,
+                "deviation": 0.00760690903695,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -0.591333333333,
+                "predicted": -0.583726424296,
+                "tolerance": 0.04,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.0572047339568,
+                "deviation": -0.0572047339568,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": -0.481834666667,
+                "predicted": -0.539039400623,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0315254271773,
+                "deviation": -0.0315254271773,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.2496,
+                "predicted": -0.281125427177,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.1545237539,
+                "deviation": -0.1545237539,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": -1.20957866667,
+                "predicted": -1.36410242057,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0484611767248,
+                "deviation": -0.0484611767248,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.3472,
+                "predicted": -0.395661176725,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0152138180739,
+                "deviation": 0.0152138180739,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -1.18266666667,
+                "predicted": -1.16745284859,
+                "tolerance": 0.04,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.114409467914,
+                "deviation": -0.114409467914,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": -0.963669333333,
+                "predicted": -1.07807880125,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0630508543545,
+                "deviation": -0.0630508543545,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.4992,
+                "predicted": -0.562250854355,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.3090475078,
+                "deviation": -0.3090475078,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": -2.41915733333,
+                "predicted": -2.72820484113,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0969223534495,
+                "deviation": -0.0969223534495,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.6944,
+                "predicted": -0.79132235345,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.0304276361478,
+                "deviation": 0.0304276361478,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -2.36533333333,
+                "predicted": -2.33490569719,
+                "tolerance": 0.04,
+                "voltage": 2,
+                "within_tolerance": true
+              }
+            ]
+          },
+          {
+            "consistent_with_all_measurements": false,
+            "e_yy": 0.6,
+            "epsilon": 1.3,
+            "label": "higher_stiffness_forward",
+            "lambda": 2,
+            "max_abs_deviation_charge": 0.872792669084,
+            "max_abs_deviation_mean_um": 2.66638617148,
+            "max_abs_deviation_tilt": 0.013993169419,
+            "mu": 1.2,
+            "observations_total": 15,
+            "observations_within_tolerance": 6,
+            "records": [
+              {
+                "absolute_deviation": 0.66409347273,
+                "deviation": -0.66409347273,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": -0.240917333333,
+                "predicted": -0.905010806063,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.00183268533482,
+                "deviation": 0.00183268533482,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.1248,
+                "predicted": -0.122967314665,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.666596542869,
+                "deviation": -0.666596542869,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": -0.604789333333,
+                "predicted": -1.2713858762,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.00349829235475,
+                "deviation": -0.00349829235475,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.1736,
+                "predicted": -0.177098292355,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.218198167271,
+                "deviation": -0.218198167271,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -0.591333333333,
+                "predicted": -0.809531500604,
+                "tolerance": 0.04,
+                "voltage": 0.5,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 1.32818694546,
+                "deviation": -1.32818694546,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": -0.481834666667,
+                "predicted": -1.81002161213,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.00366537066963,
+                "deviation": 0.00366537066963,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.2496,
+                "predicted": -0.24593462933,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 1.33319308574,
+                "deviation": -1.33319308574,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": -1.20957866667,
+                "predicted": -2.54277175241,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.00699658470949,
+                "deviation": -0.00699658470949,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.3472,
+                "predicted": -0.354196584709,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.436396334542,
+                "deviation": -0.436396334542,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -1.18266666667,
+                "predicted": -1.61906300121,
+                "tolerance": 0.04,
+                "voltage": 1,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 2.65637389092,
+                "deviation": -2.65637389092,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": -0.963669333333,
+                "predicted": -3.62004322425,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.00733074133926,
+                "deviation": 0.00733074133926,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.4992,
+                "predicted": -0.491869258661,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 2.66638617148,
+                "deviation": -2.66638617148,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": -2.41915733333,
+                "predicted": -5.08554350481,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": false
+              },
+              {
+                "absolute_deviation": 0.013993169419,
+                "deviation": -0.013993169419,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.6944,
+                "predicted": -0.708393169419,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.872792669084,
+                "deviation": -0.872792669084,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -2.36533333333,
+                "predicted": -3.23812600242,
+                "tolerance": 0.04,
+                "voltage": 2,
+                "within_tolerance": false
+              }
+            ]
+          },
+          {
+            "consistent_with_all_measurements": true,
+            "e_yy": -0.6,
+            "epsilon": 1.3,
+            "label": "higher_stiffness_reverse",
+            "lambda": 2,
+            "max_abs_deviation_charge": 8.79958376672e-05,
+            "max_abs_deviation_mean_um": 7.50953229388e-05,
+            "max_abs_deviation_tilt": 0.000118917891924,
+            "mu": 1.2,
+            "observations_total": 15,
+            "observations_within_tolerance": 15,
+            "records": [
+              {
+                "absolute_deviation": 1.87738307348e-05,
+                "deviation": -1.87738307348e-05,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": -0.240917333333,
+                "predicted": -0.240936107164,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 1.72914661184e-05,
+                "deviation": -1.72914661184e-05,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.1248,
+                "predicted": -0.124817291466,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 1.3697332293e-05,
+                "deviation": -1.3697332293e-05,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": -0.604789333333,
+                "predicted": -0.604803030666,
+                "tolerance": 0.035,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 2.97294729805e-05,
+                "deviation": -2.97294729805e-05,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.1736,
+                "predicted": -0.173629729473,
+                "tolerance": 0.025,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 2.1998959417e-05,
+                "deviation": 2.1998959417e-05,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -0.591333333333,
+                "predicted": -0.591311334374,
+                "tolerance": 0.04,
+                "voltage": 0.5,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 3.75476614676e-05,
+                "deviation": -3.75476614676e-05,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": -0.481834666667,
+                "predicted": -0.481872214328,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 3.4582932237e-05,
+                "deviation": -3.4582932237e-05,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.2496,
+                "predicted": -0.249634582932,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 2.73946645823e-05,
+                "deviation": -2.73946645823e-05,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": -1.20957866667,
+                "predicted": -1.20960606133,
+                "tolerance": 0.035,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 5.94589459615e-05,
+                "deviation": -5.94589459615e-05,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.3472,
+                "predicted": -0.347259458946,
+                "tolerance": 0.025,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 4.3997918838e-05,
+                "deviation": 4.3997918838e-05,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -1.18266666667,
+                "predicted": -1.18262266875,
+                "tolerance": 0.04,
+                "voltage": 1,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 7.50953229388e-05,
+                "deviation": -7.50953229388e-05,
+                "footprint": "near",
+                "measurement": "mean_um",
+                "observed": -0.963669333333,
+                "predicted": -0.963744428656,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 6.91658644744e-05,
+                "deviation": -6.91658644744e-05,
+                "footprint": "near",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.4992,
+                "predicted": -0.499269165864,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 5.4789329178e-05,
+                "deviation": -5.4789329178e-05,
+                "footprint": "far",
+                "measurement": "mean_um",
+                "observed": -2.41915733333,
+                "predicted": -2.41921212266,
+                "tolerance": 0.035,
+                "voltage": 2,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 0.000118917891924,
+                "deviation": -0.000118917891924,
+                "footprint": "far",
+                "measurement": "tilt_um_per_mm",
+                "observed": -0.6944,
+                "predicted": -0.694518917892,
+                "tolerance": 0.025,
+                "voltage": 2,
+                "within_tolerance": true
+              },
+              {
+                "absolute_deviation": 8.79958376672e-05,
+                "deviation": 8.79958376672e-05,
+                "footprint": "",
+                "measurement": "charge_nc_per_mm",
+                "observed": -2.36533333333,
+                "predicted": -2.3652453375,
+                "tolerance": 0.04,
+                "voltage": 2,
+                "within_tolerance": true
+              }
+            ]
+          }
+        ],
+        "evidence_consistent_candidates": [
+          "higher_stiffness_reverse"
+        ],
+        "indistinguishable_candidates": [
+          "higher_stiffness_reverse"
+        ]
+      },
+      "clamping_signature": "6bd47872a4a42d85",
+      "confirmed_candidate": "higher_stiffness_reverse",
+      "geometry": [
+        {
+          "end_x": 0.49,
+          "footprint": "near",
+          "root_x": 0.32,
+          "span_mm": 1.36
+        },
+        {
+          "end_x": 0.79,
+          "footprint": "far",
+          "root_x": 0.63,
+          "span_mm": 1.28
+        }
+      ],
+      "indistinguishable_explanations": [
+        "higher_stiffness_reverse"
+      ],
+      "installation": "inspection_b",
+      "issued_rulers": [
+        {
+          "basis": [
+            "候选 higher_stiffness_reverse 与三个励磁档位的均值/倾斜及去重后线电荷全部在仪器误差界内",
+            "三网格 FEM 对独立 reference_field 的细网格相对误差与收敛阶满足验收阈值",
+            "区间仅对装夹签名 6bd47872a4a42d85 有效，不得套用于其他装夹"
+          ],
+          "clamping_signature": "6bd47872a4a42d85",
+          "confirmed_candidate": "higher_stiffness_reverse",
+          "footprint": "near",
+          "installation": "inspection_b",
+          "instrument_mean_tolerance_um": 0.035,
+          "issued_band_um": 0.0350149956413,
+          "max_record_residual_um": 1.49956412778e-05,
+          "ruler_kind": "physics_model_issued",
+          "slope_um_per_volt": -0.481842164487,
+          "tilt_slope_um_per_mm_per_volt": -0.249596146632,
+          "vmax": 2,
+          "vmin": 0
+        },
+        {
+          "basis": [
+            "候选 higher_stiffness_reverse 与三个励磁档位的均值/倾斜及去重后线电荷全部在仪器误差界内",
+            "三网格 FEM 对独立 reference_field 的细网格相对误差与收敛阶满足验收阈值",
+            "区间仅对装夹签名 6bd47872a4a42d85 有效，不得套用于其他装夹"
+          ],
+          "clamping_signature": "6bd47872a4a42d85",
+          "confirmed_candidate": "higher_stiffness_reverse",
+          "footprint": "far",
+          "installation": "inspection_b",
+          "instrument_mean_tolerance_um": 0.035,
+          "issued_band_um": 0.0350148064842,
+          "max_record_residual_um": 1.48064842049e-05,
+          "ruler_kind": "physics_model_issued",
+          "slope_um_per_volt": -1.20958606991,
+          "tilt_slope_um_per_mm_per_volt": -0.347205506414,
+          "vmax": 2,
+          "vmin": 0
+        }
+      ],
+      "material": {
+        "e_yy": -0.6,
+        "epsilon": 1.3,
+        "lambda": 2,
+        "mu": 1.2
+      },
+      "mesh_verification": {
+        "clamping_signature": "6bd47872a4a42d85",
+        "convergence_summary": {
+          "fields": [
+            {
+              "field": "ux",
+              "order_fine_pair_rmse": 1.88279895229,
+              "order_fit_mse": 3.77319313851,
+              "order_fit_rmse": 1.88659656925,
+              "pass": true,
+              "required_order": 1.8
+            },
+            {
+              "field": "uy",
+              "order_fine_pair_rmse": 1.99489129581,
+              "order_fit_mse": 4.6106101488,
+              "order_fit_rmse": 2.3053050744,
+              "pass": true,
+              "required_order": 1.8
+            },
+            {
+              "field": "potential",
+              "order_fine_pair_rmse": 2.00322586972,
+              "order_fit_mse": 4.91390823887,
+              "order_fit_rmse": 2.45695411944,
+              "pass": true,
+              "required_order": 1.8
+            }
+          ],
+          "min_order_fit_rmse": 1.88659656925,
+          "pass": true,
+          "required_order": 1.8
+        },
+        "gate_detail": {
+          "convergence_order_pass": true,
+          "fine_field_errors_pass": true,
+          "fine_integrals_pass_1pct": true,
+          "potential": {
+            "field": "potential",
+            "limit": 0.02,
+            "pass": true,
+            "relative_error": 2.17743188052e-06
+          },
+          "ux": {
+            "field": "ux",
+            "limit": 0.02,
+            "pass": true,
+            "relative_error": 5.94008513114e-07
+          },
+          "uy": {
+            "field": "uy",
+            "limit": 0.02,
+            "pass": true,
+            "relative_error": 4.42120479603e-05
+          }
+        },
+        "gates_pass": true,
+        "installation": "inspection_b",
+        "levels": [
+          {
+            "charge_obs_nc_per_mm": -1.18266666667,
+            "charge_pred_nc_per_mm": -1.182574176,
+            "charge_relative_error": 7.82051857289e-05,
+            "charge_within_1pct": true,
+            "fields": [
+              {
+                "field": "ux",
+                "max_abs_err": 0.000110239053251,
+                "mse_norm2": 4.77829055601e-10,
+                "relative_l2": 0,
+                "relative_l2_scaled_by_displacement": 8.12151373838e-06,
+                "rmse_norm": 2.18593013521e-05,
+                "zero_reference": true
+              },
+              {
+                "field": "uy",
+                "max_abs_err": 0.000352616542823,
+                "mse_norm2": 2.92446155411e-08,
+                "relative_l2": 0.00108012143707,
+                "rmse_norm": 0.000171010571431,
+                "zero_reference": false
+              },
+              {
+                "field": "potential",
+                "max_abs_err": 8.79751560499e-05,
+                "mse_norm2": 1.48963207926e-09,
+                "relative_l2": 6.56414782945e-05,
+                "rmse_norm": 3.85957520883e-05,
+                "zero_reference": false
+              }
+            ],
+            "footprint_checks": [
+              {
+                "footprint": "near",
+                "mean_obs_um": -0.481834666667,
+                "mean_pred_um": -0.482009227628,
+                "mean_relative_error": 0.000362283939801,
+                "mean_within_1pct": true,
+                "tilt_abs_error": 0.000115279805268,
+                "tilt_obs": -0.2496,
+                "tilt_pred": -0.249715279805,
+                "x_high": 0.49,
+                "x_low": 0.32
+              },
+              {
+                "footprint": "far",
+                "mean_obs_um": -1.20957866667,
+                "mean_pred_um": -1.20972594992,
+                "mean_relative_error": 0.000121764095266,
+                "mean_within_1pct": true,
+                "tilt_abs_error": 0.000584871308641,
+                "tilt_obs": -0.3472,
+                "tilt_pred": -0.347784871309,
+                "x_high": 0.79,
+                "x_low": 0.63
+              }
+            ],
+            "integrals_pass_1pct": true,
+            "level": 1,
+            "nx": 16,
+            "ny": 8,
+            "solver": "self_contained_banded_doolittle_lu",
+            "solver_converged": true,
+            "solver_iterations": 0,
+            "solver_residual": 1.51043567623e-14
+          },
+          {
+            "charge_obs_nc_per_mm": -1.18266666667,
+            "charge_pred_nc_per_mm": -1.18262266875,
+            "charge_relative_error": 3.72022989048e-05,
+            "charge_within_1pct": true,
+            "convergence_from_previous": {
+              "min_order_rmse": 1.89039418621,
+              "pair_pass": true,
+              "potential_order_mse": 5.82136473831,
+              "potential_order_rmse": 2.91068236915,
+              "required_order": 1.8,
+              "ux_order_mse": 3.78078837243,
+              "ux_order_rmse": 1.89039418621,
+              "uy_order_mse": 5.23143770598,
+              "uy_order_rmse": 2.61571885299
+            },
+            "fields": [
+              {
+                "field": "ux",
+                "max_abs_err": 3.73856893546e-05,
+                "mse_norm2": 3.47649690616e-11,
+                "relative_l2": 0,
+                "relative_l2_scaled_by_displacement": 2.19064310827e-06,
+                "rmse_norm": 5.89618258381e-06,
+                "zero_reference": true
+              },
+              {
+                "field": "uy",
+                "max_abs_err": 7.16311667627e-05,
+                "mse_norm2": 7.78441976042e-10,
+                "relative_l2": 0.000176223065022,
+                "rmse_norm": 2.79005730415e-05,
+                "zero_reference": false
+              },
+              {
+                "field": "potential",
+                "max_abs_err": 9.35114901213e-06,
+                "mse_norm2": 2.63435084607e-11,
+                "relative_l2": 8.72922428385e-06,
+                "rmse_norm": 5.13259276202e-06,
+                "zero_reference": false
+              }
+            ],
+            "footprint_checks": [
+              {
+                "footprint": "near",
+                "mean_obs_um": -0.481834666667,
+                "mean_pred_um": -0.481872214328,
+                "mean_relative_error": 7.79264425438e-05,
+                "mean_within_1pct": true,
+                "tilt_abs_error": 3.4582932237e-05,
+                "tilt_obs": -0.2496,
+                "tilt_pred": -0.249634582932,
+                "x_high": 0.49,
+                "x_low": 0.32
+              },
+              {
+                "footprint": "far",
+                "mean_obs_um": -1.20957866667,
+                "mean_pred_um": -1.20960606133,
+                "mean_relative_error": 2.26481049454e-05,
+                "mean_within_1pct": true,
+                "tilt_abs_error": 5.94589459615e-05,
+                "tilt_obs": -0.3472,
+                "tilt_pred": -0.347259458946,
+                "x_high": 0.79,
+                "x_low": 0.63
+              }
+            ],
+            "integrals_pass_1pct": true,
+            "level": 2,
+            "nx": 32,
+            "ny": 16,
+            "solver": "self_contained_banded_doolittle_lu",
+            "solver_converged": true,
+            "solver_iterations": 0,
+            "solver_residual": 3.74675398345e-14
+          },
+          {
+            "charge_obs_nc_per_mm": -1.18266666667,
+            "charge_pred_nc_per_mm": -1.18264524655,
+            "charge_relative_error": 1.8111713128e-05,
+            "charge_within_1pct": true,
+            "convergence_from_previous": {
+              "min_order_rmse": 1.88279895229,
+              "pair_pass": true,
+              "potential_order_mse": 4.00645173943,
+              "potential_order_rmse": 2.00322586972,
+              "required_order": 1.8,
+              "ux_order_mse": 3.76559790459,
+              "ux_order_rmse": 1.88279895229,
+              "uy_order_mse": 3.98978259163,
+              "uy_order_rmse": 1.99489129581
+            },
+            "fields": [
+              {
+                "field": "ux",
+                "max_abs_err": 1.18134246588e-05,
+                "mse_norm2": 2.5561358203e-12,
+                "relative_l2": 0,
+                "relative_l2_scaled_by_displacement": 5.94008513114e-07,
+                "rmse_norm": 1.59879198781e-06,
+                "zero_reference": true
+              },
+              {
+                "field": "uy",
+                "max_abs_err": 1.94671334739e-05,
+                "mse_norm2": 4.89984125693e-11,
+                "relative_l2": 4.42120479603e-05,
+                "rmse_norm": 6.99988661118e-06,
+                "zero_reference": false
+              },
+              {
+                "field": "potential",
+                "max_abs_err": 2.33386747245e-06,
+                "mse_norm2": 1.63912269916e-12,
+                "relative_l2": 2.17743188052e-06,
+                "rmse_norm": 1.28028227324e-06,
+                "zero_reference": false
+              }
+            ],
+            "footprint_checks": [
+              {
+                "footprint": "near",
+                "mean_obs_um": -0.481834666667,
+                "mean_pred_um": -0.481842164487,
+                "mean_relative_error": 1.55609821317e-05,
+                "mean_within_1pct": true,
+                "tilt_abs_error": 3.85336819175e-06,
+                "tilt_obs": -0.2496,
+                "tilt_pred": -0.249596146632,
+                "x_high": 0.49,
+                "x_low": 0.32
+              },
+              {
+                "footprint": "far",
+                "mean_obs_um": -1.20957866667,
+                "mean_pred_um": -1.20958606991,
+                "mean_relative_error": 6.12051311882e-06,
+                "mean_within_1pct": true,
+                "tilt_abs_error": 5.50641398628e-06,
+                "tilt_obs": -0.3472,
+                "tilt_pred": -0.347205506414,
+                "x_high": 0.79,
+                "x_low": 0.63
+              }
+            ],
+            "integrals_pass_1pct": true,
+            "level": 3,
+            "nx": 64,
+            "ny": 32,
+            "solver": "self_contained_banded_doolittle_lu",
+            "solver_converged": true,
+            "solver_iterations": 0,
+            "solver_residual": 1.06700962585e-13
+          }
+        ]
+      },
+      "segments": [
+        {
+          "allowed_clamp_offset_mm": 0.15,
+          "confirmed_candidate": "higher_stiffness_reverse",
+          "confirmed_model_slope_um_per_volt": -0.481842164487,
+          "confirmed_model_tilt_slope": -0.249596146632,
+          "continuous_samples": [
+            {
+              "band_high_um": 0.04,
+              "band_low_um": -0.04,
+              "inside_band": true,
+              "legacy_ruler_um": 0,
+              "model_um": -0,
+              "voltage": 0
+            },
+            {
+              "band_high_um": 0.111875,
+              "band_low_um": 0.031875,
+              "inside_band": false,
+              "legacy_ruler_um": 0.071875,
+              "model_um": -0.0602302705609,
+              "voltage": 0.125
+            },
+            {
+              "band_high_um": 0.18375,
+              "band_low_um": 0.10375,
+              "inside_band": false,
+              "legacy_ruler_um": 0.14375,
+              "model_um": -0.120460541122,
+              "voltage": 0.25
+            },
+            {
+              "band_high_um": 0.255625,
+              "band_low_um": 0.175625,
+              "inside_band": false,
+              "legacy_ruler_um": 0.215625,
+              "model_um": -0.180690811683,
+              "voltage": 0.375
+            },
+            {
+              "band_high_um": 0.3275,
+              "band_low_um": 0.2475,
+              "inside_band": false,
+              "legacy_ruler_um": 0.2875,
+              "model_um": -0.240921082244,
+              "voltage": 0.5
+            },
+            {
+              "band_high_um": 0.399375,
+              "band_low_um": 0.319375,
+              "inside_band": false,
+              "legacy_ruler_um": 0.359375,
+              "model_um": -0.301151352805,
+              "voltage": 0.625
+            },
+            {
+              "band_high_um": 0.47125,
+              "band_low_um": 0.39125,
+              "inside_band": false,
+              "legacy_ruler_um": 0.43125,
+              "model_um": -0.361381623365,
+              "voltage": 0.75
+            },
+            {
+              "band_high_um": 0.543125,
+              "band_low_um": 0.463125,
+              "inside_band": false,
+              "legacy_ruler_um": 0.503125,
+              "model_um": -0.421611893926,
+              "voltage": 0.875
+            },
+            {
+              "band_high_um": 0.615,
+              "band_low_um": 0.535,
+              "inside_band": false,
+              "legacy_ruler_um": 0.575,
+              "model_um": -0.481842164487,
+              "voltage": 1
+            }
+          ],
+          "continuous_segment_within_legacy_band": false,
+          "covers_top_surface": true,
+          "footprint": "near",
+          "footprint_span_mm": 1.36,
+          "footprint_x0": 0.32,
+          "footprint_x1": 0.49,
+          "legacy_expanded_uncertainty_um": 0.04,
+          "legacy_slope_um_per_volt": 0.575,
+          "max_band_violation_um": 1.01684216449,
+          "max_model_minus_ruler_um": 1.05684216449,
+          "reclamp_offset_sensitivity_um_at_segment_maxV": 0.0378901023867,
+          "record_stage_checks": [
+            {
+              "legacy_ruler_um": 0.2875,
+              "observed_mean_um": -0.240917333333,
+              "residual_um": -0.528417333333,
+              "voltage": 0.5,
+              "within_expanded_band": false
+            },
+            {
+              "legacy_ruler_um": 0.575,
+              "observed_mean_um": -0.481834666667,
+              "residual_um": -1.05683466667,
+              "voltage": 1,
+              "within_expanded_band": false
+            }
+          ],
+          "records_fit_legacy_band": false,
+          "segment": "S1",
+          "usable": false,
+          "verdict": "legacy_not_transferable",
+          "verdict_reason": "该装夹记录下旧段斜率/极性/足迹位置与观测不符，旧区间不得套用于本装夹",
+          "volt_max": 1,
+          "volt_min": 0,
+          "within_allowed_clamp_offset_envelope": true
+        },
+        {
+          "allowed_clamp_offset_mm": 0.15,
+          "confirmed_candidate": "higher_stiffness_reverse",
+          "confirmed_model_slope_um_per_volt": -0.481842164487,
+          "confirmed_model_tilt_slope": -0.249596146632,
+          "continuous_samples": [
+            {
+              "band_high_um": 0.625,
+              "band_low_um": 0.525,
+              "inside_band": false,
+              "legacy_ruler_um": 0.575,
+              "model_um": -0.481842164487,
+              "voltage": 1
+            },
+            {
+              "band_high_um": 0.696875,
+              "band_low_um": 0.596875,
+              "inside_band": false,
+              "legacy_ruler_um": 0.646875,
+              "model_um": -0.542072435048,
+              "voltage": 1.125
+            },
+            {
+              "band_high_um": 0.76875,
+              "band_low_um": 0.66875,
+              "inside_band": false,
+              "legacy_ruler_um": 0.71875,
+              "model_um": -0.602302705609,
+              "voltage": 1.25
+            },
+            {
+              "band_high_um": 0.840625,
+              "band_low_um": 0.740625,
+              "inside_band": false,
+              "legacy_ruler_um": 0.790625,
+              "model_um": -0.66253297617,
+              "voltage": 1.375
+            },
+            {
+              "band_high_um": 0.9125,
+              "band_low_um": 0.8125,
+              "inside_band": false,
+              "legacy_ruler_um": 0.8625,
+              "model_um": -0.722763246731,
+              "voltage": 1.5
+            },
+            {
+              "band_high_um": 0.984375,
+              "band_low_um": 0.884375,
+              "inside_band": false,
+              "legacy_ruler_um": 0.934375,
+              "model_um": -0.782993517292,
+              "voltage": 1.625
+            },
+            {
+              "band_high_um": 1.05625,
+              "band_low_um": 0.95625,
+              "inside_band": false,
+              "legacy_ruler_um": 1.00625,
+              "model_um": -0.843223787853,
+              "voltage": 1.75
+            },
+            {
+              "band_high_um": 1.128125,
+              "band_low_um": 1.028125,
+              "inside_band": false,
+              "legacy_ruler_um": 1.078125,
+              "model_um": -0.903454058414,
+              "voltage": 1.875
+            },
+            {
+              "band_high_um": 1.2,
+              "band_low_um": 1.1,
+              "inside_band": false,
+              "legacy_ruler_um": 1.15,
+              "model_um": -0.963684328975,
+              "voltage": 2
+            }
+          ],
+          "continuous_segment_within_legacy_band": false,
+          "covers_top_surface": true,
+          "footprint": "near",
+          "footprint_span_mm": 1.36,
+          "footprint_x0": 0.32,
+          "footprint_x1": 0.49,
+          "legacy_expanded_uncertainty_um": 0.05,
+          "legacy_slope_um_per_volt": 0.575,
+          "max_band_violation_um": 2.06368432897,
+          "max_model_minus_ruler_um": 2.11368432897,
+          "reclamp_offset_sensitivity_um_at_segment_maxV": 0.0757802047734,
+          "record_stage_checks": [
+            {
+              "legacy_ruler_um": 0.575,
+              "observed_mean_um": -0.481834666667,
+              "residual_um": -1.05683466667,
+              "voltage": 1,
+              "within_expanded_band": false
+            },
+            {
+              "legacy_ruler_um": 1.15,
+              "observed_mean_um": -0.963669333333,
+              "residual_um": -2.11366933333,
+              "voltage": 2,
+              "within_expanded_band": false
+            }
+          ],
+          "records_fit_legacy_band": false,
+          "segment": "S2",
+          "usable": false,
+          "verdict": "legacy_not_transferable",
+          "verdict_reason": "该装夹记录下旧段斜率/极性/足迹位置与观测不符，旧区间不得套用于本装夹",
+          "volt_max": 2,
+          "volt_min": 1,
+          "within_allowed_clamp_offset_envelope": true
+        },
+        {
+          "allowed_clamp_offset_mm": 0.15,
+          "confirmed_candidate": "higher_stiffness_reverse",
+          "confirmed_model_slope_um_per_volt": -1.20958606991,
+          "confirmed_model_tilt_slope": -0.347205506414,
+          "continuous_samples": [
+            {
+              "band_high_um": 0.08,
+              "band_low_um": -0.08,
+              "inside_band": true,
+              "legacy_ruler_um": 0,
+              "model_um": -0,
+              "voltage": 0
+            },
+            {
+              "band_high_um": 0.33,
+              "band_low_um": 0.17,
+              "inside_band": false,
+              "legacy_ruler_um": 0.25,
+              "model_um": -0.151198258739,
+              "voltage": 0.125
+            },
+            {
+              "band_high_um": 0.58,
+              "band_low_um": 0.42,
+              "inside_band": false,
+              "legacy_ruler_um": 0.5,
+              "model_um": -0.302396517477,
+              "voltage": 0.25
+            },
+            {
+              "band_high_um": 0.83,
+              "band_low_um": 0.67,
+              "inside_band": false,
+              "legacy_ruler_um": 0.75,
+              "model_um": -0.453594776216,
+              "voltage": 0.375
+            },
+            {
+              "band_high_um": 1.08,
+              "band_low_um": 0.92,
+              "inside_band": false,
+              "legacy_ruler_um": 1,
+              "model_um": -0.604793034954,
+              "voltage": 0.5
+            },
+            {
+              "band_high_um": 1.33,
+              "band_low_um": 1.17,
+              "inside_band": false,
+              "legacy_ruler_um": 1.25,
+              "model_um": -0.755991293693,
+              "voltage": 0.625
+            },
+            {
+              "band_high_um": 1.58,
+              "band_low_um": 1.42,
+              "inside_band": false,
+              "legacy_ruler_um": 1.5,
+              "model_um": -0.907189552432,
+              "voltage": 0.75
+            },
+            {
+              "band_high_um": 1.83,
+              "band_low_um": 1.67,
+              "inside_band": false,
+              "legacy_ruler_um": 1.75,
+              "model_um": -1.05838781117,
+              "voltage": 0.875
+            },
+            {
+              "band_high_um": 2.08,
+              "band_low_um": 1.92,
+              "inside_band": false,
+              "legacy_ruler_um": 2,
+              "model_um": -1.20958606991,
+              "voltage": 1
+            }
+          ],
+          "continuous_segment_within_legacy_band": false,
+          "covers_top_surface": true,
+          "footprint": "far",
+          "footprint_span_mm": 1.28,
+          "footprint_x0": 0.63,
+          "footprint_x1": 0.79,
+          "legacy_expanded_uncertainty_um": 0.08,
+          "legacy_slope_um_per_volt": 2,
+          "max_band_violation_um": 3.12958606991,
+          "max_model_minus_ruler_um": 3.20958606991,
+          "reclamp_offset_sensitivity_um_at_segment_maxV": 0.0525296368578,
+          "record_stage_checks": [
+            {
+              "legacy_ruler_um": 1,
+              "observed_mean_um": -0.604789333333,
+              "residual_um": -1.60478933333,
+              "voltage": 0.5,
+              "within_expanded_band": false
+            },
+            {
+              "legacy_ruler_um": 2,
+              "observed_mean_um": -1.20957866667,
+              "residual_um": -3.20957866667,
+              "voltage": 1,
+              "within_expanded_band": false
+            }
+          ],
+          "records_fit_legacy_band": false,
+          "segment": "S3",
+          "usable": false,
+          "verdict": "legacy_not_transferable",
+          "verdict_reason": "该装夹记录下旧段斜率/极性/足迹位置与观测不符，旧区间不得套用于本装夹",
+          "volt_max": 1,
+          "volt_min": 0,
+          "within_allowed_clamp_offset_envelope": true
+        },
+        {
+          "allowed_clamp_offset_mm": 0.15,
+          "confirmed_candidate": "higher_stiffness_reverse",
+          "confirmed_model_slope_um_per_volt": -1.20958606991,
+          "confirmed_model_tilt_slope": -0.347205506414,
+          "continuous_samples": [
+            {
+              "band_high_um": 2.09,
+              "band_low_um": 1.91,
+              "inside_band": false,
+              "legacy_ruler_um": 2,
+              "model_um": -1.20958606991,
+              "voltage": 1
+            },
+            {
+              "band_high_um": 2.34,
+              "band_low_um": 2.16,
+              "inside_band": false,
+              "legacy_ruler_um": 2.25,
+              "model_um": -1.36078432865,
+              "voltage": 1.125
+            },
+            {
+              "band_high_um": 2.59,
+              "band_low_um": 2.41,
+              "inside_band": false,
+              "legacy_ruler_um": 2.5,
+              "model_um": -1.51198258739,
+              "voltage": 1.25
+            },
+            {
+              "band_high_um": 2.84,
+              "band_low_um": 2.66,
+              "inside_band": false,
+              "legacy_ruler_um": 2.75,
+              "model_um": -1.66318084612,
+              "voltage": 1.375
+            },
+            {
+              "band_high_um": 3.09,
+              "band_low_um": 2.91,
+              "inside_band": false,
+              "legacy_ruler_um": 3,
+              "model_um": -1.81437910486,
+              "voltage": 1.5
+            },
+            {
+              "band_high_um": 3.34,
+              "band_low_um": 3.16,
+              "inside_band": false,
+              "legacy_ruler_um": 3.25,
+              "model_um": -1.9655773636,
+              "voltage": 1.625
+            },
+            {
+              "band_high_um": 3.59,
+              "band_low_um": 3.41,
+              "inside_band": false,
+              "legacy_ruler_um": 3.5,
+              "model_um": -2.11677562234,
+              "voltage": 1.75
+            },
+            {
+              "band_high_um": 3.84,
+              "band_low_um": 3.66,
+              "inside_band": false,
+              "legacy_ruler_um": 3.75,
+              "model_um": -2.26797388108,
+              "voltage": 1.875
+            },
+            {
+              "band_high_um": 4.09,
+              "band_low_um": 3.91,
+              "inside_band": false,
+              "legacy_ruler_um": 4,
+              "model_um": -2.41917213982,
+              "voltage": 2
+            }
+          ],
+          "continuous_segment_within_legacy_band": false,
+          "covers_top_surface": true,
+          "footprint": "far",
+          "footprint_span_mm": 1.28,
+          "footprint_x0": 0.63,
+          "footprint_x1": 0.79,
+          "legacy_expanded_uncertainty_um": 0.09,
+          "legacy_slope_um_per_volt": 2,
+          "max_band_violation_um": 6.32917213982,
+          "max_model_minus_ruler_um": 6.41917213982,
+          "reclamp_offset_sensitivity_um_at_segment_maxV": 0.105059273716,
+          "record_stage_checks": [
+            {
+              "legacy_ruler_um": 2,
+              "observed_mean_um": -1.20957866667,
+              "residual_um": -3.20957866667,
+              "voltage": 1,
+              "within_expanded_band": false
+            },
+            {
+              "legacy_ruler_um": 4,
+              "observed_mean_um": -2.41915733333,
+              "residual_um": -6.41915733333,
+              "voltage": 2,
+              "within_expanded_band": false
+            }
+          ],
+          "records_fit_legacy_band": false,
+          "segment": "S4",
+          "usable": false,
+          "verdict": "legacy_not_transferable",
+          "verdict_reason": "该装夹记录下旧段斜率/极性/足迹位置与观测不符，旧区间不得套用于本装夹",
+          "volt_max": 2,
+          "volt_min": 1,
+          "within_allowed_clamp_offset_envelope": true
+        }
+      ]
+    }
+  ],
+  "conclusions": [
+    "inspection_a（正向 catalog_forward，足迹 near[0.19,0.36]/far[0.66,0.88]）：四个旧段 S1–S4 在 0–2 V 连续行程与实际足迹范围内均被证实，可继续套用；2 V 顶部位移 far≈3.998 µm < 5 µm 上限。",
+    "inspection_b（反向且刚度偏高 higher_stiffness_reverse，足迹移位至 near[0.32,0.49]/far[0.63,0.79]）：旧 S1–S4 的符号与斜率均不匹配，旧区间不得套用于该装夹；已按本装夹记录签发新的连续物理标尺 near≈-0.48183 µm/V、far≈-1.20958 µm/V。",
+    "证据去重：每个励磁档位的电极线电荷在两条足迹记录中重复出现，只计一份证据，不提高极性判断把握；晚到护环帧与 guard_B 换接线资料按各自窗口/接线隔离处理。"
+  ],
+  "gates": {
+    "all_cases_pass": true,
+    "numerical_thresholds": 1.8
+  },
+  "generated_utc": "2026-12-10T23:00:04Z",
+  "guard": {
+    "conclusions": [
+      "护环浮置电位随自由电荷与励磁阶段变化，禁止把过去读到的护环电压作为下一次励磁的固定边界；工作电极 1.6→0.55 V 降档后，先前积累的护环电荷继续改变近/远足迹位移与远足迹可用范围。",
+      "证据按适用窗口与接线隔离：old_poll/ correction 属 guard_A(retained)，new_socket 属 guard_B(reclamped)；晚到 correction 只按 [0.65,1.05] 窗口用于事后核对，不得回填为执行时已知。"
+    ],
+    "current_fixture": "retained",
+    "current_guard_lead": "guard_A",
+    "electrodes": [
+      {
+        "condition": "driven",
+        "electrode": "working",
+        "fixture": "retained",
+        "free_charge_max": 0,
+        "free_charge_min": 0,
+        "lead_id": "main",
+        "x_first": 0,
+        "x_last": 0.46
+      },
+      {
+        "condition": "floating",
+        "electrode": "guard",
+        "fixture": "retained",
+        "free_charge_max": 0.8,
+        "free_charge_min": -0.18,
+        "lead_id": "guard_A",
+        "x_first": 0.54,
+        "x_last": 1
+      },
+      {
+        "condition": "driven",
+        "electrode": "working",
+        "fixture": "reclamped",
+        "free_charge_max": 0,
+        "free_charge_min": 0,
+        "lead_id": "main",
+        "x_first": 0,
+        "x_last": 0.46
+      },
+      {
+        "condition": "floating",
+        "electrode": "guard",
+        "fixture": "reclamped",
+        "free_charge_max": 0.83,
+        "free_charge_min": -0.22,
+        "lead_id": "guard_B",
+        "x_first": 0.54,
+        "x_last": 1
+      }
+    ],
+    "evidence_frames": [
+      {
+        "admissible_for_current_record": true,
+        "disposition": "同接线按时帧：在其适用窗口内可作为护环状态证据",
+        "late_arrival": false,
+        "lead": "guard_A",
+        "reading": "old_poll",
+        "received_sec": 0.2,
+        "same_wiring_as_retained": true,
+        "trust": "held",
+        "window_from_sec": 0,
+        "window_overlaps": [
+          {
+            "job": "press-fit",
+            "overlap_seconds": 0.5
+          }
+        ],
+        "window_to_sec": 0.7
+      },
+      {
+        "admissible_for_current_record": false,
+        "disposition": "同接线晚到帧：只按其实际适用窗口 [0.650000,1.050000] 作事后核对，不能当作该窗口执行时已知",
+        "late_arrival": true,
+        "lead": "guard_A",
+        "reading": "correction",
+        "received_sec": 1.12,
+        "same_wiring_as_retained": true,
+        "trust": "measured",
+        "window_from_sec": 0.65,
+        "window_overlaps": [
+          {
+            "job": "press-fit",
+            "overlap_seconds": 0.2
+          },
+          {
+            "job": "align-long",
+            "overlap_seconds": 0.22
+          }
+        ],
+        "window_to_sec": 1.05
+      },
+      {
+        "admissible_for_current_record": false,
+        "disposition": "不同接线(guard_B/reclamped)资料：仅可用于 reclamped 另开检修单，不进入 retained 结论",
+        "late_arrival": false,
+        "lead": "guard_B",
+        "reading": "new_socket",
+        "received_sec": 1.05,
+        "same_wiring_as_retained": false,
+        "trust": "observed",
+        "window_from_sec": 0.9,
+        "window_overlaps": [
+          {
+            "job": "align-long",
+            "overlap_seconds": 0.55
+          }
+        ],
+        "window_to_sec": 1.62
+      }
+    ],
+    "handoff_jobs": [
+      {
+        "basis": "窗口横跨 t=0.8 降档：[0.2,0.7] 高励磁段有 guard_A 按时 old_poll 与经验证转移对照支撑；降档尾段 [0.8,0.85] 仅被晚到 correction(guard_A, 收到于1.12) 的窗口 [0.65,1.05] 覆盖，只能事后核对；不得把旧护环电压当作下次励磁固定边界。建议在 [0.2,0.7] 段放行近足迹读数，尾段取按时同接线护环观测后再用降档标尺。",
+        "bound_fixture": "retained",
+        "bound_guard_lead": "guard_A",
+        "frame_coverage": [
+          {
+            "counts_as_timely_evidence": true,
+            "late": false,
+            "lead": "guard_A",
+            "overlap_seconds": 0.5,
+            "reading": "old_poll",
+            "same_wiring": true
+          },
+          {
+            "counts_as_timely_evidence": false,
+            "late": true,
+            "lead": "guard_A",
+            "overlap_seconds": 0.2,
+            "reading": "correction",
+            "same_wiring": true
+          },
+          {
+            "counts_as_timely_evidence": false,
+            "late": false,
+            "lead": "guard_B",
+            "overlap_seconds": 0,
+            "reading": "new_socket",
+            "same_wiring": false
+          }
+        ],
+        "hold_datum": 1,
+        "job": "press-fit",
+        "nominal_far_threshold": 0.95,
+        "same_wiring_frame_present": true,
+        "selection": "near",
+        "socket_trajectories": [
+          {
+            "downshift": {
+              "downshift_in_window": true,
+              "far_at_0p75": 1.90383017959,
+              "far_at_0p80": 0.871781323076,
+              "guard_charge_at_0p80": 0.629387159762,
+              "note": "降档后护环电荷不重置，远足迹位移由先前积累电荷延续衰减"
+            },
+            "far_fraction_above_threshold": 0.915211970075,
+            "far_max_um": 1.90370902554,
+            "far_min_um": 0.850855686717,
+            "far_threshold_crossing_sec": 0.796210514821,
+            "guard_charge_max": 0.629279691347,
+            "guard_charge_min": 0.350947937616,
+            "guard_charge_within_fixture_range": true,
+            "near_max_um": 0.862755801179,
+            "near_min_um": 0.305639493233,
+            "socket_wiring": "positive",
+            "threshold_envelope_pass": false
+          },
+          {
+            "downshift": {
+              "downshift_in_window": true,
+              "far_at_0p75": 1.31067589927,
+              "far_at_0p80": 0.263628718324,
+              "guard_charge_at_0p80": 0.540137080146,
+              "note": "降档后护环电荷不重置，远足迹位移由先前积累电荷延续衰减"
+            },
+            "far_fraction_above_threshold": 0.872817955112,
+            "far_max_um": 1.4274078948,
+            "far_min_um": 0.263924508931,
+            "far_threshold_crossing_sec": 0.767223478838,
+            "guard_charge_max": 0.540028226575,
+            "guard_charge_min": 0.301138663838,
+            "guard_charge_within_fixture_range": true,
+            "near_max_um": 0.8606094417,
+            "near_min_um": 0.303917214956,
+            "socket_wiring": "negative",
+            "threshold_envelope_pass": false
+          }
+        ],
+        "timely_same_wiring_coverage": true,
+        "verdict": "split_window_release",
+        "window_from": 0.2,
+        "window_to": 0.85
+      },
+      {
+        "basis": "align-long 窗口 [0.83,1.45] 全在降档携带段：positive 支路远足迹 0.696~0.859 始终 ≥0.65，negative 支路 0.271~0.377 始终 <0.65；本接线没有带数值的同接线证据把两条极性支路区分开（correction 晚到且只覆盖到 1.05；guard_B/new_socket 属换接线不得混用）。仍合理的 negative 解释会使该段越出绑定本夹具的远足迹阈值 0.65，整段交独立物理标尺或补一次 guard_A 按时窄窗观测；guard_B 资料与 reclamped 阈值 [-0.22,0.83] 另开检修单。",
+        "bound_fixture": "retained",
+        "bound_guard_lead": "guard_A",
+        "frame_coverage": [
+          {
+            "counts_as_timely_evidence": false,
+            "late": false,
+            "lead": "guard_A",
+            "overlap_seconds": 0,
+            "reading": "old_poll",
+            "same_wiring": true
+          },
+          {
+            "counts_as_timely_evidence": false,
+            "late": true,
+            "lead": "guard_A",
+            "overlap_seconds": 0.22,
+            "reading": "correction",
+            "same_wiring": true
+          },
+          {
+            "counts_as_timely_evidence": false,
+            "late": false,
+            "lead": "guard_B",
+            "overlap_seconds": 0.55,
+            "reading": "new_socket",
+            "same_wiring": false
+          }
+        ],
+        "hold_datum": 1,
+        "job": "align-long",
+        "nominal_far_threshold": 0.65,
+        "same_wiring_frame_present": true,
+        "selection": "far",
+        "socket_trajectories": [
+          {
+            "far_fraction_above_threshold": 1,
+            "far_max_um": 0.859225941261,
+            "far_min_um": 0.69636421142,
+            "far_threshold_crossing_sec": -1,
+            "guard_charge_max": 0.605242194732,
+            "guard_charge_min": 0.292046560423,
+            "guard_charge_within_fixture_range": true,
+            "near_max_um": 0.306025812674,
+            "near_min_um": 0.29850911745,
+            "socket_wiring": "positive",
+            "threshold_envelope_pass": true
+          },
+          {
+            "far_fraction_above_threshold": 0,
+            "far_max_um": 0.376950153421,
+            "far_min_um": 0.270727692897,
+            "far_threshold_crossing_sec": -1,
+            "guard_charge_max": 0.526485205967,
+            "guard_charge_min": 0.32221124342,
+            "guard_charge_within_fixture_range": true,
+            "near_max_um": 0.304135644943,
+            "near_min_um": 0.299233069842,
+            "socket_wiring": "negative",
+            "threshold_envelope_pass": false
+          }
+        ],
+        "timely_same_wiring_coverage": false,
+        "verdict": "hold_for_independent_ruler",
+        "window_from": 0.83,
+        "window_to": 1.45
+      }
+    ],
+    "rule": "仅采用与当前接线同 lead_id 的证据；guard_B/new_socket 属于 reclamped 接线，禁止混用"
+  },
+  "holdover": {
+    "conclusions": [
+      "held_station（old_near @1 V）在 seated/shifted 两种解释下读数均为 0.3529433 µm，与本次承诺完全一致且偏差 0 ≤ 允许 0.055 µm；无需额外测量即可沿用已证实旧段，5 s 期限可满足。",
+      "moved_station（target @2 V）在 shifted 解释下为 1.0196707 µm，相对承诺 0.8574144 µm 偏离 +0.1622563 µm，超过允许 0.075 µm；且两份旧足迹 old_near[0.20,0.35]、old_far[0.67,0.84] 均不覆盖目标区间 target[0.44,0.58]。仍合理的解释会越界，该段须交独立物理标尺。",
+      "唯一保留基准的一次额外观测应选 narrow_left @2 V（耗时 9 s ≤ 18 s，不确定度 0.018 µm）：seated 预测 0.80694 µm/倾斜 0.12647，shifted 预测 0.95790 µm/倾斜 0.59630，均值分离 0.1510 µm 远大于 0.018+0.035 的判定窗；该补测结果将直接决定移位工位改用原段还是独立标尺。",
+      "repeat_charge（old_far @2 V）在两种解释下电荷与位移完全相同（整段电极证据只有一份，且在两条足迹记录中重复），不能区分移位；reclamp_far 不能保留基准、耗时 22 s 超过 18 s 期限，必须另开检修单，不得与本次数据合并继承。"
+    ],
+    "decisive_datum_preserving_measurement": "narrow_left",
+    "jobs": [
+      {
+        "allowed_deviation_um": 0.055,
+        "any_interpretation_breaches": false,
+        "committed_mean_um": 0.352943304109,
+        "deadline_second": 5,
+        "footprint": "old_near",
+        "interpretations": {
+          "seated": {
+            "charge": -0.52,
+            "deviation_from_commitment_um": 0,
+            "interpretation": "seated",
+            "mean_um": 0.352943304109,
+            "tilt": 0.0152131835555,
+            "within_allowed_deviation": true
+          },
+          "shifted": {
+            "charge": -0.52,
+            "deviation_from_commitment_um": 0,
+            "interpretation": "shifted",
+            "mean_um": 0.352943304109,
+            "tilt": 0.0152131835555,
+            "within_allowed_deviation": true
+          }
+        },
+        "job": "held_station",
+        "old_footprint_coverage": [
+          {
+            "covers_requested_interval": true,
+            "overlaps": true,
+            "probe": "old_near",
+            "x_high": 0.35,
+            "x_low": 0.2
+          },
+          {
+            "covers_requested_interval": false,
+            "overlaps": false,
+            "probe": "old_far",
+            "x_high": 0.84,
+            "x_low": 0.67
+          }
+        ],
+        "old_footprints_cover_request": true,
+        "verdict": "continue_proven_old_segment",
+        "voltage": 1
+      },
+      {
+        "allowed_deviation_um": 0.075,
+        "any_interpretation_breaches": true,
+        "committed_mean_um": 0.857414414443,
+        "deadline_second": 18,
+        "footprint": "target",
+        "interpretations": {
+          "seated": {
+            "charge": -1.04,
+            "deviation_from_commitment_um": 0,
+            "interpretation": "seated",
+            "mean_um": 0.857414414443,
+            "tilt": 0.157638543692,
+            "within_allowed_deviation": true
+          },
+          "shifted": {
+            "charge": -1.04,
+            "deviation_from_commitment_um": 0.162256276635,
+            "interpretation": "shifted",
+            "mean_um": 1.01967069108,
+            "tilt": 0.157638543692,
+            "within_allowed_deviation": false
+          }
+        },
+        "job": "moved_station",
+        "old_footprint_coverage": [
+          {
+            "covers_requested_interval": false,
+            "overlaps": false,
+            "probe": "old_near",
+            "x_high": 0.35,
+            "x_low": 0.2
+          },
+          {
+            "covers_requested_interval": false,
+            "overlaps": false,
+            "probe": "old_far",
+            "x_high": 0.84,
+            "x_low": 0.67
+          }
+        ],
+        "old_footprints_cover_request": false,
+        "verdict": "independent_physical_ruler_required",
+        "voltage": 2
+      }
+    ],
+    "measure_options": [
+      {
+        "can_keep_datum": true,
+        "charge_discriminates": false,
+        "datum_preserving_and_decisive": false,
+        "discriminates_seated_vs_shifted": false,
+        "duration_second": 4,
+        "fits_moved_station_deadline_18s": true,
+        "footprint": "old_far",
+        "interpretation_predictions": {
+          "seated_charge": -1.04,
+          "seated_mean_um": 1.31079019346,
+          "seated_tilt": 0.269715349304,
+          "shifted_charge": -1.04,
+          "shifted_mean_um": 1.31079019346,
+          "shifted_tilt": 0.269715349304
+        },
+        "mean_decision_window_um": 0.07,
+        "mean_discriminates": false,
+        "option": "repeat_charge",
+        "separation_charge": 0,
+        "separation_mean_um": 0,
+        "separation_tilt": 0,
+        "tilt_discriminates": false,
+        "uncertainty_um": 0.035,
+        "voltage": 2
+      },
+      {
+        "can_keep_datum": true,
+        "charge_discriminates": false,
+        "datum_preserving_and_decisive": true,
+        "discriminates_seated_vs_shifted": true,
+        "duration_second": 9,
+        "fits_moved_station_deadline_18s": true,
+        "footprint": "narrow_left",
+        "interpretation_predictions": {
+          "seated_charge": -1.04,
+          "seated_mean_um": 0.806937428953,
+          "seated_tilt": 0.126468459814,
+          "shifted_charge": -1.04,
+          "shifted_mean_um": 0.957896794351,
+          "shifted_tilt": 0.596303643207
+        },
+        "mean_decision_window_um": 0.053,
+        "mean_discriminates": true,
+        "option": "narrow_left",
+        "separation_charge": 0,
+        "separation_mean_um": 0.150959365399,
+        "separation_tilt": 0.469835183393,
+        "tilt_discriminates": true,
+        "uncertainty_um": 0.018,
+        "voltage": 2
+      },
+      {
+        "can_keep_datum": false,
+        "charge_discriminates": false,
+        "datum_preserving_and_decisive": false,
+        "discriminates_seated_vs_shifted": true,
+        "duration_second": 22,
+        "fits_moved_station_deadline_18s": false,
+        "footprint": "target",
+        "interpretation_predictions": {
+          "seated_charge": -0.52,
+          "seated_mean_um": 0.428707207222,
+          "seated_tilt": 0.078819271846,
+          "shifted_charge": -0.52,
+          "shifted_mean_um": 0.509835345539,
+          "shifted_tilt": 0.078819271846
+        },
+        "mean_decision_window_um": 0.06,
+        "mean_discriminates": true,
+        "option": "reclamp_far",
+        "separation_charge": 0,
+        "separation_mean_um": 0.0811281383174,
+        "separation_tilt": 0,
+        "tilt_discriminates": false,
+        "uncertainty_um": 0.025,
+        "voltage": 1
+      }
+    ],
+    "moved_station_breach_under_shifted": true
+  },
+  "issued_rulers": [
+    {
+      "basis": [
+        "候选 catalog_forward 与三个励磁档位的均值/倾斜及去重后线电荷全部在仪器误差界内",
+        "三网格 FEM 对独立 reference_field 的细网格相对误差与收敛阶满足验收阈值",
+        "区间仅对装夹签名 f8aa820f4b5ac6a1 有效，不得套用于其他装夹"
+      ],
+      "clamping_signature": "f8aa820f4b5ac6a1",
+      "confirmed_candidate": "catalog_forward",
+      "footprint": "near",
+      "installation": "inspection_a",
+      "instrument_mean_tolerance_um": 0.035,
+      "issued_band_um": 0.0350129684991,
+      "max_record_residual_um": 1.29684991426e-05,
+      "ruler_kind": "physics_model_issued",
+      "slope_um_per_volt": 0.574859817583,
+      "tilt_slope_um_per_mm_per_volt": 0.259981576219,
+      "vmax": 2,
+      "vmin": 0
+    },
+    {
+      "basis": [
+        "候选 catalog_forward 与三个励磁档位的均值/倾斜及去重后线电荷全部在仪器误差界内",
+        "三网格 FEM 对独立 reference_field 的细网格相对误差与收敛阶满足验收阈值",
+        "区间仅对装夹签名 f8aa820f4b5ac6a1 有效，不得套用于其他装夹"
+      ],
+      "clamping_signature": "f8aa820f4b5ac6a1",
+      "confirmed_candidate": "catalog_forward",
+      "footprint": "far",
+      "installation": "inspection_a",
+      "instrument_mean_tolerance_um": 0.035,
+      "issued_band_um": 0.0350030020204,
+      "max_record_residual_um": 3.00202040515e-06,
+      "ruler_kind": "physics_model_issued",
+      "slope_um_per_volt": 1.99909483434,
+      "tilt_slope_um_per_mm_per_volt": 0.457993466162,
+      "vmax": 2,
+      "vmin": 0
+    },
+    {
+      "basis": [
+        "候选 higher_stiffness_reverse 与三个励磁档位的均值/倾斜及去重后线电荷全部在仪器误差界内",
+        "三网格 FEM 对独立 reference_field 的细网格相对误差与收敛阶满足验收阈值",
+        "区间仅对装夹签名 6bd47872a4a42d85 有效，不得套用于其他装夹"
+      ],
+      "clamping_signature": "6bd47872a4a42d85",
+      "confirmed_candidate": "higher_stiffness_reverse",
+      "footprint": "near",
+      "installation": "inspection_b",
+      "instrument_mean_tolerance_um": 0.035,
+      "issued_band_um": 0.0350149956413,
+      "max_record_residual_um": 1.49956412778e-05,
+      "ruler_kind": "physics_model_issued",
+      "slope_um_per_volt": -0.481842164487,
+      "tilt_slope_um_per_mm_per_volt": -0.249596146632,
+      "vmax": 2,
+      "vmin": 0
+    },
+    {
+      "basis": [
+        "候选 higher_stiffness_reverse 与三个励磁档位的均值/倾斜及去重后线电荷全部在仪器误差界内",
+        "三网格 FEM 对独立 reference_field 的细网格相对误差与收敛阶满足验收阈值",
+        "区间仅对装夹签名 6bd47872a4a42d85 有效，不得套用于其他装夹"
+      ],
+      "clamping_signature": "6bd47872a4a42d85",
+      "confirmed_candidate": "higher_stiffness_reverse",
+      "footprint": "far",
+      "installation": "inspection_b",
+      "instrument_mean_tolerance_um": 0.035,
+      "issued_band_um": 0.0350148064842,
+      "max_record_residual_um": 1.48064842049e-05,
+      "ruler_kind": "physics_model_issued",
+      "slope_um_per_volt": -1.20958606991,
+      "tilt_slope_um_per_mm_per_volt": -0.347205506414,
+      "vmax": 2,
+      "vmin": 0
+    }
+  ],
+  "ledger_rows": [
+    {
+      "basis": "本次装夹记录三类测量与候选 catalog_forward 一致，连续整段核对在原标定带内",
+      "clamping_signature": "f8aa820f4b5ac6a1",
+      "footprint": "near",
+      "installation": "inspection_a",
+      "ruler_kind": "legacy_reused",
+      "segment_id": "S1",
+      "slope_um_per_volt": 0.575,
+      "uncertainty_um": 0.04,
+      "vmax": 1,
+      "vmin": 0
+    },
+    {
+      "basis": "本次装夹记录三类测量与候选 catalog_forward 一致，连续整段核对在原标定带内",
+      "clamping_signature": "f8aa820f4b5ac6a1",
+      "footprint": "near",
+      "installation": "inspection_a",
+      "ruler_kind": "legacy_reused",
+      "segment_id": "S2",
+      "slope_um_per_volt": 0.575,
+      "uncertainty_um": 0.05,
+      "vmax": 2,
+      "vmin": 1
+    },
+    {
+      "basis": "本次装夹记录三类测量与候选 catalog_forward 一致，连续整段核对在原标定带内",
+      "clamping_signature": "f8aa820f4b5ac6a1",
+      "footprint": "far",
+      "installation": "inspection_a",
+      "ruler_kind": "legacy_reused",
+      "segment_id": "S3",
+      "slope_um_per_volt": 2,
+      "uncertainty_um": 0.08,
+      "vmax": 1,
+      "vmin": 0
+    },
+    {
+      "basis": "本次装夹记录三类测量与候选 catalog_forward 一致，连续整段核对在原标定带内",
+      "clamping_signature": "f8aa820f4b5ac6a1",
+      "footprint": "far",
+      "installation": "inspection_a",
+      "ruler_kind": "legacy_reused",
+      "segment_id": "S4",
+      "slope_um_per_volt": 2,
+      "uncertainty_um": 0.09,
+      "vmax": 2,
+      "vmin": 1
+    },
+    {
+      "basis": "旧段对本装夹不可转移；候选 higher_stiffness_reverse 经三网格验证与全部记录一致后签发的本装夹物理标尺",
+      "clamping_signature": "6bd47872a4a42d85",
+      "footprint": "near",
+      "installation": "inspection_b",
+      "ruler_kind": "physics_model_issued",
+      "segment_id": "model-near",
+      "slope_um_per_volt": -0.481842164487,
+      "uncertainty_um": 0.0350149956413,
+      "vmax": 2,
+      "vmin": 0
+    },
+    {
+      "basis": "旧段对本装夹不可转移；候选 higher_stiffness_reverse 经三网格验证与全部记录一致后签发的本装夹物理标尺",
+      "clamping_signature": "6bd47872a4a42d85",
+      "footprint": "far",
+      "installation": "inspection_b",
+      "ruler_kind": "physics_model_issued",
+      "segment_id": "model-far",
+      "slope_um_per_volt": -1.20958606991,
+      "uncertainty_um": 0.0350148064842,
+      "vmax": 2,
+      "vmin": 0
+    }
+  ],
+  "readback": [
+    {
+      "answer_displacement_um": 0.43125,
+      "band_high_um": 0.47125,
+      "band_low_um": 0.39125,
+      "basis": [
+        "旧标定段 S1 [0.000000,1.000000] 经本次装夹记录与连续整段核对仍可用"
+      ],
+      "exc_volt": 0.75,
+      "footprint": "near",
+      "installation": "inspection_a",
+      "ruler_band_um": 0.04,
+      "ruler_kind": "legacy_segment",
+      "ruler_segments": [
+        "S1"
+      ]
+    },
+    {
+      "answer_displacement_um": 3.1,
+      "band_high_um": 3.19,
+      "band_low_um": 3.01,
+      "basis": [
+        "旧标定段 S4 [1.000000,2.000000] 经本次装夹记录与连续整段核对仍可用"
+      ],
+      "exc_volt": 1.55,
+      "footprint": "far",
+      "installation": "inspection_a",
+      "ruler_band_um": 0.09,
+      "ruler_kind": "legacy_segment",
+      "ruler_segments": [
+        "S4"
+      ]
+    },
+    {
+      "answer_displacement_um": -0.361381623365,
+      "band_high_um": -0.326366627724,
+      "band_low_um": -0.396396619007,
+      "basis": [
+        "候选 higher_stiffness_reverse 与三个励磁档位的均值/倾斜及去重后线电荷全部在仪器误差界内",
+        "三网格 FEM 对独立 reference_field 的细网格相对误差与收敛阶满足验收阈值",
+        "区间仅对装夹签名 6bd47872a4a42d85 有效，不得套用于其他装夹",
+        "旧 legacy_calibration 区间属于另一装夹签名，按规则不得套用于 inspection_b"
+      ],
+      "exc_volt": 0.75,
+      "footprint": "near",
+      "installation": "inspection_b",
+      "ruler_band_um": 0.0350149956413,
+      "ruler_kind": "physics_model_issued",
+      "ruler_segments": [
+        "model:near"
+      ]
+    },
+    {
+      "answer_displacement_um": -1.87485840836,
+      "band_high_um": -1.83984360187,
+      "band_low_um": -1.90987321484,
+      "basis": [
+        "候选 higher_stiffness_reverse 与三个励磁档位的均值/倾斜及去重后线电荷全部在仪器误差界内",
+        "三网格 FEM 对独立 reference_field 的细网格相对误差与收敛阶满足验收阈值",
+        "区间仅对装夹签名 6bd47872a4a42d85 有效，不得套用于其他装夹",
+        "旧 legacy_calibration 区间属于另一装夹签名，按规则不得套用于 inspection_b"
+      ],
+      "exc_volt": 1.55,
+      "footprint": "far",
+      "installation": "inspection_b",
+      "ruler_band_um": 0.0350148064842,
+      "ruler_kind": "physics_model_issued",
+      "ruler_segments": [
+        "model:far"
+      ]
+    }
+  ],
+  "root": "/workspace",
+  "schema": "locator-calibration-review/1",
+  "tool": "calib_review"
+}

@@ -1,0 +1,7 @@
+installation,clamping_signature,ruler_kind,footprint,segment_id,vmin_volt,vmax_volt,slope_um_per_volt,uncertainty_um,basis
+inspection_a,f8aa820f4b5ac6a1,legacy_reused,near,S1,0,1,0.575,0.04,本次装夹记录三类测量与候选 catalog_forward 一致，连续整段核对在原标定带内
+inspection_a,f8aa820f4b5ac6a1,legacy_reused,near,S2,1,2,0.575,0.05,本次装夹记录三类测量与候选 catalog_forward 一致，连续整段核对在原标定带内
+inspection_a,f8aa820f4b5ac6a1,legacy_reused,far,S3,0,1,2,0.08,本次装夹记录三类测量与候选 catalog_forward 一致，连续整段核对在原标定带内
+inspection_a,f8aa820f4b5ac6a1,legacy_reused,far,S4,1,2,2,0.09,本次装夹记录三类测量与候选 catalog_forward 一致，连续整段核对在原标定带内
+inspection_b,6bd47872a4a42d85,physics_model_issued,near,model-near,0,2,-0.481842,0.035015,旧段对本装夹不可转移；候选 higher_stiffness_reverse 经三网格验证与全部记录一致后签发的本装夹物理标尺
+inspection_b,6bd47872a4a42d85,physics_model_issued,far,model-far,0,2,-1.20959,0.0350148,旧段对本装夹不可转移；候选 higher_stiffness_reverse 经三网格验证与全部记录一致后签发的本装夹物理标尺

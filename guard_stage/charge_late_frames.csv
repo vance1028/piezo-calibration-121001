@@ -1,0 +1,4 @@
+reading,from_sec,to_sec,received_sec,lead,trust
+old_poll,0,0.7,0.2,guard_A,held
+correction,0.65,1.05,1.12,guard_A,measured
+new_socket,0.9,1.62,1.05,guard_B,observed

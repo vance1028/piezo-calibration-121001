@@ -1,0 +1,5 @@
+fixture,electrode,x_first,x_last,field_condition,signed_free_charge_min,signed_free_charge_max,lead_id
+retained,working,0,0.46,driven,0,0,main
+retained,guard,0.54,1,floating,-0.18,0.8,guard_A
+reclamped,working,0,0.46,driven,0,0,main
+reclamped,guard,0.54,1,floating,-0.22,0.83,guard_B

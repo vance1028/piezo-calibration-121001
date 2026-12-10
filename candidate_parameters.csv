@@ -1,0 +1,5 @@
+label,lambda,mu,epsilon,e_yy
+catalog_forward,2,1,1.3,0.6
+catalog_reverse,2,1,1.3,-0.6
+higher_stiffness_forward,2,1.2,1.3,0.6
+higher_stiffness_reverse,2,1.2,1.3,-0.6

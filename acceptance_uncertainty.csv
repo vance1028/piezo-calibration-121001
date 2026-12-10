@@ -1,0 +1,4 @@
+measurement,absolute_tolerance
+mean_um,0.035
+tilt_um_per_mm,0.025
+charge_nc_per_mm,0.04
